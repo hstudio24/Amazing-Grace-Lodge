@@ -1333,23 +1333,31 @@
       .mbn-list {
         position: relative;
         display: grid;
-        grid-template-columns: repeat(5, 1fr);
+        grid-template-columns: repeat(5, minmax(0, 1fr));
         align-items: center;
         list-style: none;
       }
 
-      /* Gliding Active Pill Indicator */
+      /* Gliding Active Pill Indicator (positioned by script from the active tab) */
       .mbn-indicator {
         position: absolute;
-        top: 2px;
-        bottom: 2px;
         left: 0;
-        width: 20%;
+        top: 0;
+        width: 0;
+        height: 0;
         border-radius: 16px;
         background: rgba(36, 52, 77, 0.10);
-        transition: transform 0.3s cubic-bezier(.4, 0, .2, 1);
+        box-shadow: inset 0 0 0 1px rgba(36, 52, 77, 0.12);
+        opacity: 0;
+        transform: translate3d(0, 0, 0) scale(0.9);
+        will-change: transform, width;
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), width 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
         pointer-events: none;
         z-index: 0;
+      }
+
+      .mbn-indicator.on {
+        opacity: 1;
       }
 
       .mbn-tab {
@@ -1375,7 +1383,14 @@
       .mbn-tab svg {
         width: 22px;
         height: 22px;
-        transition: transform 0.28s cubic-bezier(.4, 0, .2, 1), color 0.25s ease;
+        transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+      }
+
+      .mbn-tab span[data-i18n] {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
       }
 
       .mbn-tab.active {
@@ -1383,7 +1398,7 @@
       }
 
       .mbn-tab.active svg {
-        transform: scale(1.12);
+        transform: translateY(-2px);
         color: var(--indigo);
       }
 
@@ -1437,10 +1452,13 @@
       html {
         scroll-behavior: auto;
       }
-      .reveal, .card, .btn, .mobile-bottom-nav, .mbn-indicator, .mbn-tab, .mbn-tab svg {
+      .reveal, .card, .btn, .mobile-bottom-nav, .mbn-tab, .mbn-tab svg {
         transition: none !important;
         animation: none !important;
         transform: none !important;
+      }
+      .mbn-indicator {
+        transition: none !important;
       }
       .reveal {
         opacity: 1;
@@ -1448,6 +1466,21 @@
       .mobile-bottom-nav.nav-hidden {
         transform: none !important;
       }
+    }
+
+    /* =====================================================================
+       MOBILE OVERFLOW FIX: nothing may be wider than the phone screen
+       ===================================================================== */
+    html, body { max-width: 100%; overflow-x: hidden; }
+    @supports (overflow-x: clip) {
+      html, body { overflow-x: clip; }
+    }
+    .cal-weekdays, .cal-days { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    @media (max-width: 480px) {
+      .cal-box { padding: 14px; }
+      .cal-weekdays, .cal-days { gap: 4px; }
+      .cal-day { aspect-ratio: auto; height: 42px; min-height: 42px; }
+      .unit-tabs { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     }
   </style>
 </head>
@@ -3250,23 +3283,95 @@
     }
 
     /* =========================================================
-       9. MOBILE BOTTOM NAV (Gliding Pill, Ripple, Scroll-Spy & Hide-on-Scroll)
+       9. MOBILE BOTTOM NAV (Gliding Pill, Ripple & Scroll-Spy)
        ========================================================= */
-    const mbnNav = document.getElementById("mobileBottomNav");
-    const mbnIndicator = document.getElementById("mbnIndicator");
-    const mbnTabs = Array.from(document.querySelectorAll(".mbn-tab[data-target]"));
-
-    function setActiveBottomTab(index) {
-      mbnTabs.forEach((tab, idx) => {
-        const isAct = idx === index;
-        tab.classList.toggle("active", isAct);
-        if (isAct) tab.setAttribute("aria-current", "page");
-        else tab.removeAttribute("aria-current");
+    /* NAV KIT: sliding pill, scroll-spy and smooth anchored scrolling */
+    (function (cfg) {
+      var nav = document.querySelector(cfg.nav);
+      if (!nav) return;
+      var track = cfg.track ? nav.querySelector(cfg.track) : nav;
+      var pill = nav.querySelector(cfg.pill);
+      if (!pill || !track) return;
+      var items = [];
+      Array.prototype.forEach.call(nav.querySelectorAll(cfg.tab), function (a) {
+        var id = cfg.target(a);
+        var sec = id ? document.getElementById(id) : null;
+        if (sec) items.push({ a: a, id: id, sec: sec });
       });
-      if (mbnIndicator) {
-        mbnIndicator.style.transform = `translateX(${index * 100}%)`;
+      var active = null, ticking = false, lockUntil = 0, lockTimer = 0;
+      function reduce() { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
+
+      /* put the pill behind a tab; the first reveal snaps into place instead of sliding in from the corner */
+      function place() {
+        if (!active) { pill.classList.remove("on"); return; }
+        var tr = track.getBoundingClientRect(), r = active.getBoundingClientRect();
+        if (!r.width) return;
+        var x = r.left - tr.left, y = r.top - tr.top;
+        function apply() {
+          pill.style.width = r.width + "px";
+          pill.style.height = r.height + "px";
+          pill.style.transform = "translate3d(" + x + "px," + y + "px,0) scale(1)";
+        }
+        if (!pill.classList.contains("on")) {
+          pill.style.transition = "none"; apply(); void pill.offsetWidth;
+          pill.style.transition = ""; pill.classList.add("on");
+        } else apply();
       }
-    }
+      function setActive(a) {
+        if (a === active) return;
+        active = a;
+        items.forEach(function (it) {
+          var on = it.a === a;
+          it.a.classList.toggle("active", on);
+          if (on) it.a.setAttribute("aria-current", "page"); else it.a.removeAttribute("aria-current");
+        });
+        place();
+      }
+      /* the section under the reading line is active; none (a section without a tab) hides the pill */
+      function spy() {
+        ticking = false;
+        if (performance.now() < lockUntil) return;
+        var line = window.innerHeight * 0.4, cur = null;
+        for (var i = 0; i < items.length; i++) {
+          var r = items[i].sec.getBoundingClientRect();
+          if (r.top <= line && r.bottom > line) { cur = items[i].a; break; }
+        }
+        setActive(cur);
+      }
+      function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", function () { place(); onScroll(); });
+      window.addEventListener("orientationchange", function () { setTimeout(function () { place(); onScroll(); }, 250); });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+      if ("ResizeObserver" in window) new ResizeObserver(place).observe(nav);
+
+      /* the sticky header covers the top of the screen, so the heading must land just below it */
+      function offset() {
+        var h = document.querySelector(cfg.header);
+        var b = h ? h.getBoundingClientRect().bottom : 0;
+        return Math.max(0, b) + 12;
+      }
+      function release() { lockUntil = 0; clearTimeout(lockTimer); spy(); }
+      nav.addEventListener("click", function (e) {
+        var a = e.target.closest(cfg.tab);
+        if (!a || !nav.contains(a)) return;
+        var id = cfg.target(a);
+        var sec = id ? document.getElementById(id) : null;
+        if (!sec) return;                      /* action tabs (Book) keep the site's own handler */
+        e.preventDefault(); e.stopPropagation();
+        setActive(a);                          /* move the pill now, don't wait for the scroll */
+        lockUntil = performance.now() + 1200;  /* stop the spy fighting the smooth scroll */
+        clearTimeout(lockTimer); lockTimer = setTimeout(release, 1250);
+        var y = id === cfg.top ? 0 : Math.max(0, sec.getBoundingClientRect().top + window.scrollY - offset());
+        window.scrollTo({ top: y, behavior: reduce() ? "auto" : "smooth" });
+      });
+      /* a finger or wheel takes over from the animated scroll immediately */
+      ["wheel", "touchstart"].forEach(function (t) {
+        window.addEventListener(t, function () { if (lockUntil) release(); }, { passive: true });
+      });
+      if ("onscrollend" in window) window.addEventListener("scrollend", function () { if (lockUntil) release(); });
+      spy();
+    })({ nav: "#mobileBottomNav", track: "#mbnList", pill: "#mbnIndicator", tab: ".mbn-tab", target: function (a) { return a.getAttribute("data-target"); }, header: ".site-header", top: "home" });
 
     // Ripple feedback on tap
     document.querySelectorAll(".mbn-tab").forEach(tab => {
@@ -3283,43 +3388,6 @@
         ripple.addEventListener("animationend", () => ripple.remove());
       });
     });
-
-    // Smooth scroll on tab click
-    mbnTabs.forEach((tab, idx) => {
-      tab.addEventListener("click", (e) => {
-        e.preventDefault();
-        setActiveBottomTab(idx);
-        const target = document.getElementById(tab.dataset.target);
-        if (target) {
-          target.scrollIntoView({ behavior: "smooth" });
-        }
-      });
-    });
-
-    // Scroll-spy with IntersectionObserver
-    const spySections = ["home", "availability", "rooms", "events"].map(id => document.getElementById(id));
-    const spyObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const idx = spySections.indexOf(entry.target);
-          if (idx !== -1) setActiveBottomTab(idx);
-        }
-      });
-    }, { rootMargin: "-35% 0px -50% 0px" });
-    spySections.forEach(sec => sec && spyObserver.observe(sec));
-
-    // Subtle hide on scroll down, return on scroll up
-    let lastScrollY = window.scrollY;
-    window.addEventListener("scroll", () => {
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      const curY = window.scrollY;
-      if (curY > lastScrollY + 14 && curY > 160) {
-        mbnNav.classList.add("nav-hidden");
-      } else if (curY < lastScrollY - 8) {
-        mbnNav.classList.remove("nav-hidden");
-      }
-      lastScrollY = curY;
-    }, { passive: true });
 
     /* =========================================================
        10. KEYBOARD ACCESSIBILITY, SCROLL REVEAL & TOAST
