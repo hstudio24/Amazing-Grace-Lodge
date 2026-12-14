@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#24344D" />
-  <title>Amazing Grace Lodge Kundasang — Mountain Rooms & Function Hall (Demo)</title>
-  <meta name="description" content="Direct-booking demo for Amazing Grace Lodge in Kampung Sinisian, Kundasang, Sabah. Mountain-view rooms and a function hall for up to 35 guests." />
+  <title>Amazing Grace Lodge Kundasang — Direct Booking & Events Demo | @_HSTUDIO24</title>
+  <meta name="description" content="DEMO PREVIEW: Amazing Grace Lodge in Kundasang, Sabah. Mountain-view rooms and a function hall for up to 35 guests. Crafted by @_HSTUDIO24." />
+  
+  <!-- Open Graph & Twitter -->
   <meta property="og:title" content="Amazing Grace Lodge Kundasang — Direct Booking Demo" />
-  <meta property="og:description" content="Wake up to the mountain. Gather in comfort. Mountain-view rooms and a function hall for up to 35 guests in Kundasang." />
+  <meta property="og:description" content="Wake up to the mountain. Gather in comfort. Mountain-view rooms and function hall up to 35 pax in Kundasang, Sabah." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Amazing Grace Lodge Kundasang — Direct Booking Demo" />
-  <meta name="twitter:description" content="Mountain-view rooms and a function hall for up to 35 guests in Kundasang, Sabah." />
 
+  <!-- Google Fonts: Lora & Nunito Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet" />
@@ -23,191 +24,138 @@
     :root {
       --indigo: #24344D;
       --indigo-dark: #192538;
+      --indigo-light: #354A6B;
       --gold: #E3A93B;
-      --gold-hover: #D29628;
-      --gold-ink: #1F1B16;
+      --gold-hover: #D19628;
+      --gold-soft: rgba(227, 169, 59, 0.16);
       --cream: #FAF4E8;
-      --cream-card: #FFFFFF;
-      --cream-alt: #F2E9D8;
+      --cream-dark: #F0E6D3;
+      --white: #FFFFFF;
       --sage: #7C9A7E;
-      --sage-dark: #4C6B4E;
-      --sage-light: #E8F0E8;
+      --sage-dark: #4E6B50;
+      --sage-soft: rgba(124, 154, 126, 0.16);
       --charcoal: #2E2A27;
-      --muted: #5C554E;
+      --muted: #5C554F;
       --border: #E2D7C5;
-      --danger: #B83A2D;
-      --radius: 14px;
-      --radius-sm: 9px;
-      --shadow: 0 10px 28px -8px rgba(36, 52, 77, 0.10);
-      --shadow-lg: 0 20px 44px -12px rgba(36, 52, 77, 0.18);
+      --danger: #B83A3A;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 10px rgba(36, 52, 77, 0.06);
+      --shadow-md: 0 10px 28px rgba(36, 52, 77, 0.10);
+      --shadow-lg: 0 18px 44px rgba(36, 52, 77, 0.16);
       --font-head: 'Lora', Georgia, serif;
       --font-body: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --header-h: 72px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { font-size: 16px; }
-    body {
+    *, *::before, *::after {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 24px);
+    }
+
+    body {
       font-family: var(--font-body);
       background-color: var(--cream);
       color: var(--charcoal);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: 72px;
+      overflow-x: hidden;
     }
-    @media (min-width: 900px) { body { padding-bottom: 0; } }
+
+    @media (max-width: 900px) {
+      body {
+        padding-bottom: calc(88px + env(safe-area-inset-bottom));
+      }
+    }
 
     h1, h2, h3, h4 {
       font-family: var(--font-head);
       color: var(--indigo);
       line-height: 1.25;
-      margin: 0 0 0.6rem;
+      font-weight: 600;
     }
-    p { margin: 0 0 1rem; }
-    img { max-width: 100%; display: block; }
-    button, input, select, textarea { font-family: inherit; font-size: 1rem; }
-    a { color: inherit; text-decoration: none; }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: 1rem;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
 
     :focus-visible {
       outline: 3px solid var(--gold);
       outline-offset: 2px;
     }
 
-    .container {
-      width: 100%;
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0 1.15rem;
-    }
-    section {
-      padding: 3.75rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-    section:last-of-type { border-bottom: none; }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--sage-dark);
-      background: var(--sage-light);
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-      margin-bottom: 0.65rem;
-    }
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 2rem;
-    }
-    .section-head h2 { font-size: clamp(1.65rem, 3.2vw, 2.25rem); }
-    .section-head p { color: var(--muted); font-size: 1.02rem; }
-
-    .photo-note {
-      font-size: 0.76rem;
-      color: var(--muted);
-      font-style: italic;
-      margin-top: 0.4rem;
-    }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      padding: 0.72rem 1.3rem;
-      border-radius: var(--radius-sm);
-      font-weight: 700;
-      font-size: 0.95rem;
-      border: 1.5px solid transparent;
-      cursor: pointer;
-      transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
-      text-align: center;
-    }
-    .btn:hover { transform: translateY(-1px); }
-    .btn:active { transform: translateY(0); }
-    .btn-primary {
-      background: var(--gold);
-      color: var(--gold-ink);
-      box-shadow: 0 4px 12px rgba(227, 169, 59, 0.35);
-    }
-    .btn-primary:hover { background: var(--gold-hover); }
-    .btn-indigo {
-      background: var(--indigo);
-      color: #FFFFFF;
-    }
-    .btn-indigo:hover { background: var(--indigo-dark); }
-    .btn-outline {
-      background: transparent;
-      border-color: var(--indigo);
-      color: var(--indigo);
-    }
-    .btn-outline:hover { background: rgba(36, 52, 77, 0.06); }
-    .btn-white-outline {
-      background: rgba(255, 255, 255, 0.14);
-      border-color: #FFFFFF;
-      color: #FFFFFF;
-      backdrop-filter: blur(4px);
-    }
-    .btn-white-outline:hover { background: rgba(255, 255, 255, 0.25); }
-    .btn-whatsapp {
-      background: #1F7A4C;
-      color: #FFFFFF;
-    }
-    .btn-whatsapp:hover { background: #18623D; }
-    .btn-sm { padding: 0.48rem 0.9rem; font-size: 0.86rem; }
-
     /* Demo Top Banner */
     .demo-banner {
       background: var(--indigo-dark);
-      color: #FAF4E8;
+      color: var(--cream);
       font-size: 0.82rem;
       font-weight: 600;
       text-align: center;
-      padding: 0.48rem 1rem;
-      letter-spacing: 0.01em;
+      padding: 8px 16px;
+      letter-spacing: 0.02em;
+      border-bottom: 2px solid var(--gold);
     }
     .demo-banner span {
-      display: inline-block;
-      background: var(--gold);
-      color: var(--gold-ink);
+      color: var(--gold);
       font-weight: 700;
-      padding: 0.08rem 0.45rem;
-      border-radius: 4px;
-      margin-right: 0.4rem;
-      font-size: 0.74rem;
     }
 
-    /* Sticky Header */
+    /* Sticky Top Nav */
     .site-header {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: rgba(250, 244, 232, 0.95);
-      backdrop-filter: blur(10px);
+      z-index: 900;
+      background: rgba(250, 244, 232, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
+      height: var(--header-h);
+      transition: box-shadow 0.3s ease;
     }
-    .nav-inner {
+
+    .nav-container {
+      max-width: 1220px;
+      margin: 0 auto;
+      height: 100%;
+      padding: 0 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
-      height: 66px;
+      gap: 16px;
     }
+
     .brand {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 1.08rem;
+      gap: 10px;
+      text-decoration: none;
       color: var(--indigo);
     }
+
     .brand-mark {
-      width: 36px;
-      height: 36px;
+      width: 38px;
+      height: 38px;
       border-radius: 10px;
       background: var(--indigo);
       color: var(--gold);
@@ -215,724 +163,1328 @@
       place-items: center;
       flex-shrink: 0;
     }
-    .nav-links {
-      display: none;
-      align-items: center;
-      gap: 1.15rem;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--charcoal);
+
+    .brand-text strong {
+      display: block;
+      font-family: var(--font-head);
+      font-size: 1.05rem;
+      line-height: 1.1;
     }
-    .nav-links a:hover { color: var(--indigo); text-decoration: underline; text-underline-offset: 4px; }
-    @media (min-width: 980px) { .nav-links { display: flex; } }
+    .brand-text small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--charcoal);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 6px 4px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--indigo);
+      border-bottom-color: var(--gold);
+    }
 
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      gap: 10px;
     }
+
     .lang-switch {
       display: inline-flex;
-      background: var(--cream-alt);
+      background: var(--cream-dark);
+      padding: 3px;
+      border-radius: 99px;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 2px;
     }
+
     .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 99px;
       font-size: 0.78rem;
       font-weight: 700;
-      padding: 0.28rem 0.52rem;
-      border-radius: 6px;
-      cursor: pointer;
+      color: var(--muted);
+      transition: all 0.2s;
     }
+
     .lang-btn.active {
       background: var(--indigo);
-      color: #FFFFFF;
+      color: var(--white);
     }
 
-    /* Mobile Bottom Nav */
-    .mobile-nav {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 45;
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      padding: 0.35rem 0 calc(0.35rem + env(safe-area-inset-bottom));
-      box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
-    }
-    @media (min-width: 900px) { .mobile-nav { display: none; } }
-    .mobile-nav a, .mobile-nav button {
-      border: none;
-      background: none;
-      display: flex;
-      flex-direction: column;
+    .btn {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 2px;
-      font-size: 0.7rem;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
       font-weight: 700;
-      color: var(--indigo);
-      padding: 0.2rem 0;
-      cursor: pointer;
-    }
-    .mobile-nav .m-book {
-      color: var(--gold-ink);
-      background: var(--gold);
-      margin: 0 0.25rem;
-      border-radius: 8px;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.2s var(--ease), background-color 0.2s, box-shadow 0.2s;
+      min-height: 44px;
     }
 
-    /* Hero */
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--indigo-dark);
+      box-shadow: 0 4px 14px rgba(227, 169, 59, 0.32);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--indigo);
+      color: var(--white);
+    }
+
+    .btn-secondary:hover {
+      background: var(--indigo-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--indigo);
+      color: var(--indigo);
+    }
+
+    .btn-outline:hover {
+      background: var(--indigo);
+      color: var(--white);
+    }
+
+    .btn-whatsapp {
+      background: #226B46;
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: #1B5738;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links, .desktop-book-btn {
+        display: none;
+      }
+    }
+
+    /* Container & Section Layout */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 72px 0;
+    }
+
+    section.alt-bg {
+      background: var(--cream-dark);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 40px;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--sage-dark);
+      background: var(--sage-soft);
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      margin-bottom: 12px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .photo-disclaimer {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 6px;
+    }
+
+    /* Hero Section */
     .hero {
       position: relative;
-      min-height: 540px;
+      min-height: min(86vh, 760px);
       display: flex;
       align-items: center;
-      color: #FFFFFF;
-      padding: 4.5rem 0;
-      border-bottom: none;
+      padding: 64px 0;
+      color: var(--white);
       overflow: hidden;
-      background: var(--indigo-dark);
     }
+
     .hero-bg {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      opacity: 0.56;
+      z-index: 0;
     }
+
     .hero-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(25, 37, 56, 0.72) 0%, rgba(25, 37, 56, 0.84) 100%);
+      background: linear-gradient(105deg, rgba(25, 37, 56, 0.88) 0%, rgba(36, 52, 77, 0.68) 55%, rgba(36, 52, 77, 0.42) 100%);
+      z-index: 1;
     }
+
     .hero-content {
       position: relative;
       z-index: 2;
-      max-width: 720px;
+      max-width: 680px;
     }
+
     .hero .eyebrow {
       background: rgba(227, 169, 59, 0.22);
-      color: #FBE3B0;
+      color: #FCE2A6;
       border: 1px solid rgba(227, 169, 59, 0.45);
     }
+
     .hero h1 {
-      color: #FFFFFF;
-      font-size: clamp(2.1rem, 5vw, 3.35rem);
-      margin-bottom: 0.85rem;
+      color: var(--white);
+      font-size: clamp(2.25rem, 5vw, 3.6rem);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
     }
-    .hero p.lead {
-      font-size: clamp(1.05rem, 2.2vw, 1.22rem);
-      color: #F3ECE0;
-      margin-bottom: 1.4rem;
+
+    .hero p {
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+      color: #F4EFE6;
+      margin-bottom: 24px;
+      max-width: 580px;
     }
+
     .hero-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.75rem;
+      gap: 10px;
+      margin-bottom: 30px;
     }
-    .chip-hero {
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      padding: 0.38rem 0.85rem;
-      border-radius: 999px;
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 99px;
       font-size: 0.85rem;
       font-weight: 600;
-      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: var(--white);
     }
+
+    .chip.highlight {
+      background: rgba(227, 169, 59, 0.24);
+      border-color: var(--gold);
+      color: #FFE7B3;
+    }
+
     .hero-ctas {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.8rem;
+      gap: 14px;
+      margin-bottom: 18px;
     }
-    .hero .photo-note {
-      position: relative;
-      z-index: 2;
-      color: rgba(255,255,255,0.75);
-      margin-top: 1.5rem;
+
+    .hero .photo-disclaimer {
+      color: rgba(255, 255, 255, 0.78);
     }
 
     /* Cards & Grids */
     .card {
-      background: var(--cream-card);
+      background: var(--white);
+      border-radius: var(--radius-md);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.35rem;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease);
     }
-    .grid-2 { display: grid; gap: 1.35rem; grid-template-columns: 1fr; }
-    .grid-3 { display: grid; gap: 1.35rem; grid-template-columns: 1fr; }
-    .grid-4 { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
-    @media (min-width: 680px) {
-      .grid-2 { grid-template-columns: repeat(2, 1fr); }
-      .grid-3 { grid-template-columns: repeat(2, 1fr); }
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (min-width: 980px) {
-      .grid-3 { grid-template-columns: repeat(3, 1fr); }
-      .grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
     }
 
     /* Availability Calendar */
-    .cal-layout {
+    .avail-grid {
       display: grid;
-      gap: 1.5rem;
-      grid-template-columns: 1fr;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+      align-items: start;
     }
-    @media (min-width: 880px) {
-      .cal-layout { grid-template-columns: 1.35fr 1fr; align-items: start; }
+
+    @media (max-width: 860px) {
+      .avail-grid {
+        grid-template-columns: 1fr;
+      }
     }
-    .cal-top {
+
+    .cal-box, .avail-summary {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cal-controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
+      gap: 12px;
+      margin-bottom: 18px;
     }
+
     .cal-nav {
       display: flex;
       align-items: center;
-      gap: 0.65rem;
+      gap: 12px;
     }
+
     .cal-nav button {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
       border: 1px solid var(--border);
-      background: var(--cream);
-      color: var(--indigo);
+      display: grid;
+      place-items: center;
       font-weight: 700;
-      cursor: pointer;
+      color: var(--indigo);
+      transition: background 0.2s;
     }
-    .cal-nav button:hover { background: var(--cream-alt); }
+
+    .cal-nav button:hover {
+      background: var(--cream);
+    }
+
     .cal-month-label {
       font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 1.12rem;
+      font-size: 1.2rem;
+      font-weight: 600;
       color: var(--indigo);
-      min-width: 150px;
+      min-width: 155px;
       text-align: center;
     }
+
+    .field-select, .field-input, .field-textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background: var(--white);
+      color: var(--charcoal);
+      min-height: 44px;
+    }
+
+    .field-select:focus, .field-input:focus, .field-textarea:focus {
+      outline: none;
+      border-color: var(--indigo);
+    }
+
     .cal-weekdays, .cal-days {
       display: grid;
       grid-template-columns: repeat(7, 1fr);
-      gap: 5px;
+      gap: 6px;
       text-align: center;
     }
-    .cal-weekdays div {
+
+    .cal-weekdays span {
       font-size: 0.78rem;
       font-weight: 700;
       color: var(--muted);
-      padding: 0.35rem 0;
+      padding: 6px 0;
     }
+
     .cal-day {
-      aspect-ratio: 1 / 0.92;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #FFFFFF;
-      color: var(--charcoal);
-      font-weight: 700;
+      aspect-ratio: 1 / 1;
+      min-height: 42px;
+      border-radius: 10px;
       font-size: 0.9rem;
-      cursor: pointer;
+      font-weight: 600;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      transition: transform 0.12s ease, background-color 0.12s ease;
+      border: 1px solid transparent;
+      transition: all 0.15s;
+      position: relative;
     }
-    .cal-day:hover:not(:disabled) {
-      border-color: var(--indigo);
-      transform: scale(1.03);
+
+    .cal-day.empty {
+      pointer-events: none;
     }
-    .cal-day.empty { border: none; background: transparent; cursor: default; }
+
     .cal-day.past {
-      background: #EFECE6;
-      color: #A29B92;
-      border-color: transparent;
+      color: #B6AEA4;
+      background: #F6F2EA;
       cursor: not-allowed;
     }
+
+    .cal-day.available {
+      background: var(--cream);
+      border-color: var(--border);
+      color: var(--charcoal);
+    }
+
+    .cal-day.available:hover {
+      border-color: var(--indigo);
+      background: var(--white);
+    }
+
     .cal-day.booked {
-      color: #7D5A55;
-      border-color: #DFC7C3;
-      cursor: not-allowed;
       background: repeating-linear-gradient(
         -45deg,
-        #F8ECEA,
-        #F8ECEA 5px,
-        #EED9D5 5px,
-        #EED9D5 10px
+        #F3ECE0,
+        #F3ECE0 5px,
+        #E4D8C5 5px,
+        #E4D8C5 10px
       );
+      color: #8A7F73;
+      cursor: not-allowed;
     }
-    .cal-day.selected-start, .cal-day.selected-end {
+
+    .cal-day.selected, .cal-day.in-range {
       background: var(--indigo);
-      color: #FFFFFF;
+      color: var(--white);
       border-color: var(--indigo);
     }
+
     .cal-day.in-range {
-      background: rgba(227, 169, 59, 0.26);
-      border-color: var(--gold);
+      background: rgba(36, 52, 77, 0.16);
       color: var(--indigo);
     }
+
     .cal-legend {
       display: flex;
       flex-wrap: wrap;
-      gap: 1rem;
-      margin-top: 1rem;
+      gap: 16px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
       font-size: 0.82rem;
       color: var(--muted);
     }
-    .legend-item { display: inline-flex; align-items: center; gap: 0.4rem; }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
     .swatch {
       width: 16px;
       height: 16px;
       border-radius: 4px;
       border: 1px solid var(--border);
-      display: inline-block;
     }
-    .swatch.avail { background: #FFFFFF; }
+    .swatch.avail { background: var(--cream); }
     .swatch.booked {
-      background: repeating-linear-gradient(-45deg, #F8ECEA, #F8ECEA 3px, #EED9D5 3px, #EED9D5 6px);
-      border-color: #DFC7C3;
+      background: repeating-linear-gradient(-45deg, #F3ECE0, #F3ECE0 3px, #E4D8C5 3px, #E4D8C5 6px);
     }
-    .swatch.yours { background: var(--indigo); border-color: var(--indigo); }
-    .swatch.past { background: #EFECE6; }
+    .swatch.sel { background: var(--indigo); border-color: var(--indigo); }
+    .swatch.past { background: #F6F2EA; }
 
-    /* Form Controls */
-    .field { margin-bottom: 0.9rem; }
-    .field label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--indigo);
-      margin-bottom: 0.3rem;
-    }
-    .input, select, textarea {
-      width: 100%;
-      padding: 0.62rem 0.8rem;
-      border-radius: var(--radius-sm);
-      border: 1.5px solid var(--border);
-      background: #FFFFFF;
-      color: var(--charcoal);
-    }
-    .input:focus, select:focus, textarea:focus {
-      border-color: var(--indigo);
-      outline: none;
-    }
-    .row-2 {
+    .guest-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
+      gap: 12px;
+      margin: 16px 0;
     }
 
-    /* Filter Chips */
+    .label-sm {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--indigo);
+      margin-bottom: 5px;
+    }
+
+    .live-box {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      margin: 16px 0;
+    }
+
+    .live-box p {
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+    }
+
+    /* Filter Pills */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
-    .filter-chip {
-      border: 1.5px solid var(--border);
-      background: #FFFFFF;
-      color: var(--indigo);
-      font-weight: 700;
-      font-size: 0.85rem;
-      padding: 0.42rem 0.95rem;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-    .filter-chip.active {
-      background: var(--indigo);
-      color: #FFFFFF;
-      border-color: var(--indigo);
+      gap: 10px;
+      margin-bottom: 28px;
     }
 
-    /* Room Cards */
-    .room-card {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    .filter-pill {
+      padding: 8px 16px;
+      border-radius: 99px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      color: var(--charcoal);
+      min-height: 40px;
+      transition: all 0.2s;
     }
-    .room-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+
+    .filter-pill.active, .filter-pill:hover {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: var(--white);
+    }
+
+    /* Rooms Grid */
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 24px;
+    }
+
     .room-img-wrap {
       position: relative;
       height: 205px;
-      background: var(--cream-alt);
+      overflow: hidden;
     }
+
     .room-img-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.5s var(--ease);
     }
-    .badge-pax {
+
+    .card:hover .room-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .room-pax-badge {
       position: absolute;
-      top: 0.75rem;
-      left: 0.75rem;
-      background: rgba(36, 52, 77, 0.9);
-      color: #FFFFFF;
+      top: 12px;
+      right: 12px;
+      background: rgba(25, 37, 56, 0.88);
+      color: var(--white);
       font-size: 0.78rem;
       font-weight: 700;
-      padding: 0.28rem 0.65rem;
-      border-radius: 999px;
+      padding: 4px 10px;
+      border-radius: 99px;
     }
+
     .room-body {
-      padding: 1.25rem;
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      flex: 1;
+      height: calc(100% - 205px);
     }
-    .room-tags {
+
+    .room-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .room-price {
+      text-align: right;
+    }
+
+    .room-price strong {
+      font-size: 1.25rem;
+      color: var(--indigo);
+      display: block;
+    }
+
+    .room-price span {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .room-features {
+      list-style: none;
       display: flex;
       flex-wrap: wrap;
-      gap: 0.4rem;
-      margin: 0.5rem 0 1rem;
+      gap: 6px;
+      margin: 12px 0 18px;
     }
-    .tag {
-      font-size: 0.78rem;
-      font-weight: 600;
+
+    .room-features li {
+      font-size: 0.8rem;
       background: var(--cream);
-      color: var(--charcoal);
-      padding: 0.22rem 0.6rem;
-      border-radius: 6px;
       border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 6px;
+      color: var(--charcoal);
     }
-    .room-footer {
+
+    .room-body .btn {
       margin-top: auto;
-      padding-top: 0.9rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-    }
-    .price-tag {
-      font-family: var(--font-head);
-      font-size: 1.28rem;
-      font-weight: 700;
-      color: var(--indigo);
-    }
-    .price-sub {
-      display: block;
-      font-family: var(--font-body);
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--muted);
+      width: 100%;
     }
 
     /* Rate Tiers */
-    .tier-card {
-      position: relative;
-      border: 2px solid var(--border);
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      margin-top: 44px;
     }
+
+    .tier-card {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      position: relative;
+    }
+
     .tier-card.featured {
       border-color: var(--gold);
-      background: #FFFDF8;
+      background: linear-gradient(to bottom, #FFFDF8, var(--white));
     }
-    .tier-pill {
+
+    .tier-badge {
       display: inline-block;
       font-size: 0.75rem;
       font-weight: 700;
-      padding: 0.2rem 0.6rem;
-      border-radius: 6px;
-      background: var(--gold);
-      color: var(--gold-ink);
-      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 99px;
+      background: var(--gold-soft);
+      color: var(--indigo);
+      margin-bottom: 10px;
+    }
+
+    .tier-list {
+      margin-top: 14px;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .tier-list li {
+      margin-bottom: 6px;
     }
 
     /* Events & Function Hall */
-    .events-section {
-      background: linear-gradient(180deg, #F3EBDC 0%, #FAF4E8 100%);
-    }
-    .hall-hero-card {
+    .events-hero-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      margin-bottom: 1.75rem;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 32px;
+      align-items: center;
+      margin-bottom: 40px;
     }
-    @media (min-width: 860px) {
-      .hall-hero-card { grid-template-columns: 1.05fr 1fr; }
+
+    @media (max-width: 880px) {
+      .events-hero-grid {
+        grid-template-columns: 1fr;
+      }
     }
-    .hall-img-box {
+
+    .hall-media {
       position: relative;
-      min-height: 270px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
     }
-    .hall-img-box img {
+
+    .hall-media img {
       width: 100%;
-      height: 100%;
+      height: 360px;
       object-fit: cover;
     }
-    .cap-badge {
+
+    .hall-cap-badge {
       position: absolute;
-      bottom: 1rem;
-      left: 1rem;
+      bottom: 16px;
+      left: 16px;
       background: var(--gold);
-      color: var(--gold-ink);
+      color: var(--indigo-dark);
       font-weight: 700;
-      padding: 0.45rem 0.9rem;
-      border-radius: 999px;
-      box-shadow: 0 6px 16px rgba(0,0,0,0.22);
-      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: 99px;
+      box-shadow: var(--shadow-md);
+      font-size: 0.92rem;
     }
-    .hall-details { padding: 1.5rem; }
+
     .seating-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 0.65rem;
-      margin: 1rem 0;
-    }
-    @media (min-width: 520px) { .seating-grid { grid-template-columns: repeat(4, 1fr); } }
-    .seat-box {
-      background: var(--cream);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.65rem;
-      text-align: center;
-    }
-    .seat-box strong {
-      display: block;
-      font-size: 1.15rem;
-      color: var(--indigo);
-    }
-    .seat-box span {
-      font-size: 0.78rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-    .warn-box {
-      background: #FFF3E0;
-      border: 1px solid #E8B878;
-      color: #7A4408;
-      padding: 0.65rem 0.85rem;
-      border-radius: 8px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      margin-bottom: 0.85rem;
+      gap: 12px;
+      margin: 20px 0;
     }
 
-    /* Gallery */
+    .seat-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .seat-box strong {
+      display: block;
+      color: var(--indigo);
+      font-size: 0.95rem;
+    }
+
+    .seat-box span {
+      font-size: 0.84rem;
+      color: var(--sage-dark);
+      font-weight: 700;
+    }
+
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 20px;
+    }
+
+    .tag-cloud span {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 99px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .events-tools-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .events-tools-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .warn-text {
+      color: var(--danger);
+      font-size: 0.83rem;
+      font-weight: 700;
+      margin-top: 5px;
+      display: none;
+    }
+
+    /* Offers & Add-ons */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .offer-card {
+      background: var(--white);
+      border: 1.5px dashed var(--sage);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .promo-code {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--indigo);
+      color: var(--gold);
+      font-family: monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 6px;
+      letter-spacing: 0.06em;
+    }
+
+    .addon-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Gallery & Lightbox */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.85rem;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
     }
-    @media (min-width: 760px) { .gallery-grid { grid-template-columns: repeat(4, 1fr); } }
+
     .gal-item {
       position: relative;
-      border-radius: 12px;
+      border-radius: var(--radius-md);
       overflow: hidden;
-      aspect-ratio: 4 / 3;
+      height: 220px;
       cursor: pointer;
       border: 1px solid var(--border);
-      background: var(--cream-alt);
-      padding: 0;
     }
+
     .gal-item img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.3s ease;
-    }
-    .gal-item:hover img { transform: scale(1.05); }
-    .gal-cap {
-      position: absolute;
-      inset: auto 0 0 0;
-      background: linear-gradient(transparent, rgba(25,37,56,0.85));
-      color: #FFFFFF;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 1.2rem 0.65rem 0.5rem;
-      text-align: left;
+      transition: transform 0.4s var(--ease);
     }
 
-    /* Facility & Rule Cards */
-    .icon-card {
+    .gal-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .gal-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 14px 12px;
+      background: linear-gradient(transparent, rgba(25, 37, 56, 0.85));
+      color: var(--white);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    /* Facilities, Rules, Nearby, Reviews */
+    .fac-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    .fac-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
       display: flex;
       align-items: flex-start;
-      gap: 0.85rem;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem;
+      gap: 12px;
     }
-    .icon-circle {
+
+    .fac-icon {
       width: 40px;
       height: 40px;
       border-radius: 10px;
-      background: var(--sage-light);
+      background: var(--sage-soft);
       color: var(--sage-dark);
       display: grid;
       place-items: center;
       flex-shrink: 0;
-      font-weight: 700;
     }
 
-    /* Modals */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    @media (max-width: 820px) {
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .list-clean {
+      list-style: none;
+    }
+
+    .list-clean li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .list-clean li:last-child {
+      border-bottom: none;
+    }
+
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 2px;
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    /* Owner Demo & Fake QR */
+    .demo-badge {
+      display: inline-block;
+      background: #FFF0D4;
+      color: #8A5300;
+      border: 1px solid var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .qr-box {
+      text-align: center;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .fake-qr-svg {
+      width: 170px;
+      height: 170px;
+      margin: 10px auto;
+      background: var(--white);
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--indigo-dark);
+      color: #E6DFD3;
+      padding: 48px 0 36px;
+      font-size: 0.92rem;
+    }
+
+    footer h3 {
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .footer-bottom {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #BEB5A7;
+    }
+
+    /* Modals & Lightbox */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      z-index: 80;
       background: rgba(25, 37, 56, 0.72);
       backdrop-filter: blur(4px);
+      z-index: 1200;
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 1rem;
+      padding: 16px;
       overflow-y: auto;
     }
-    .modal-backdrop.open { display: flex; }
-    .modal-panel {
-      background: var(--cream);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      width: 100%;
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--white);
+      border-radius: var(--radius-lg);
       max-width: 640px;
-      max-height: 92vh;
+      width: 100%;
+      max-height: 90vh;
       overflow-y: auto;
-      padding: 1.5rem;
       box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
       position: relative;
     }
-    .modal-close {
+
+    .modal-head {
       position: sticky;
       top: 0;
-      float: right;
+      background: var(--white);
+      z-index: 5;
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--cream);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--indigo);
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-body {
+      padding: 24px;
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stepper button {
       width: 36px;
       height: 36px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: #FFFFFF;
-      color: var(--indigo);
-      font-weight: 700;
-      cursor: pointer;
-      z-index: 5;
-    }
-    .stepper {
-      display: inline-flex;
-      align-items: center;
-      border: 1.5px solid var(--border);
       border-radius: 8px;
-      background: #FFFFFF;
-      overflow: hidden;
-    }
-    .stepper button {
-      width: 34px;
-      height: 34px;
-      border: none;
-      background: var(--cream-alt);
-      color: var(--indigo);
+      border: 1.5px solid var(--border);
       font-weight: 700;
-      cursor: pointer;
+      background: var(--cream);
     }
+
     .stepper span {
-      min-width: 36px;
+      min-width: 24px;
       text-align: center;
       font-weight: 700;
     }
-    .summary-box {
-      background: #FFFFFF;
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem;
-      margin: 1rem 0;
-    }
-    .summary-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.92rem;
-      padding: 0.25rem 0;
-    }
-    .summary-total {
-      border-top: 1.5px dashed var(--border);
-      margin-top: 0.5rem;
-      padding-top: 0.6rem;
-      font-weight: 700;
-      font-size: 1.08rem;
-      color: var(--indigo);
+
+    .voucher-card {
+      background: var(--cream);
+      border: 2px solid var(--indigo);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-top: 16px;
     }
 
     /* Lightbox */
-    .lightbox-panel {
-      max-width: 860px;
-      background: #192538;
-      color: #FFFFFF;
-      border-color: rgba(255,255,255,0.18);
-      text-align: center;
-    }
-    .lightbox-img {
-      max-height: 68vh;
-      margin: 0.5rem auto 1rem;
-      border-radius: 10px;
+    .lightbox-dialog {
+      max-width: 880px;
+      background: var(--indigo-dark);
+      color: var(--white);
+      border: none;
     }
 
-    /* Animations */
+    .lightbox-img-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #111927;
+      min-height: 340px;
+    }
+
+    .lightbox-img-wrap img {
+      max-height: 70vh;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      color: var(--white);
+      font-size: 1.3rem;
+      display: grid;
+      place-items: center;
+    }
+    .lb-prev { left: 12px; }
+    .lb-next { right: 12px; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 96px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--indigo-dark);
+      color: var(--white);
+      padding: 10px 18px;
+      border-radius: 99px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      z-index: 1500;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* =========================================================
+       STEP 6: SMOOTH MOBILE BOTTOM NAVIGATION BAR (<= 900px)
+       ========================================================= */
+    .mobile-bottom-nav {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .mobile-bottom-nav {
+        display: block;
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: calc(10px + env(safe-area-inset-bottom));
+        z-index: 950;
+        background: rgba(250, 244, 232, 0.88);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(226, 215, 197, 0.9);
+        border-radius: 22px;
+        box-shadow: 0 10px 30px rgba(25, 37, 56, 0.16);
+        padding: 6px;
+        transition: transform 0.32s cubic-bezier(.4,0,.2,1), opacity 0.25s ease;
+      }
+
+      .mobile-bottom-nav.nav-hidden {
+        transform: translateY(calc(100% + 24px));
+      }
+
+      body.modal-open .mobile-bottom-nav {
+        display: none !important;
+      }
+
+      .mbn-list {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        align-items: center;
+        list-style: none;
+      }
+
+      /* Gliding Active Pill Indicator */
+      .mbn-indicator {
+        position: absolute;
+        top: 2px;
+        bottom: 2px;
+        left: 0;
+        width: 20%;
+        border-radius: 16px;
+        background: rgba(36, 52, 77, 0.10);
+        transition: transform 0.3s cubic-bezier(.4, 0, .2, 1);
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .mbn-tab {
+        position: relative;
+        z-index: 1;
+        min-height: 48px;
+        min-width: 44px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 11px;
+        font-weight: 700;
+        border-radius: 16px;
+        overflow: hidden;
+        transition: color 0.25s ease, transform 0.15s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .mbn-tab svg {
+        width: 22px;
+        height: 22px;
+        transition: transform 0.28s cubic-bezier(.4, 0, .2, 1), color 0.25s ease;
+      }
+
+      .mbn-tab.active {
+        color: var(--indigo);
+      }
+
+      .mbn-tab.active svg {
+        transform: scale(1.12);
+        color: var(--indigo);
+      }
+
+      /* Highlighted Book Tab in Sunrise Gold */
+      .mbn-tab.book-cta {
+        background: var(--gold);
+        color: var(--indigo-dark);
+        box-shadow: 0 4px 12px rgba(227, 169, 59, 0.4);
+        margin-left: 4px;
+      }
+
+      .mbn-tab.book-cta svg {
+        color: var(--indigo-dark);
+      }
+
+      .mbn-tab:active {
+        transform: scale(0.94);
+      }
+
+      /* Soft Tap Ripple */
+      .mbn-ripple {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(36, 52, 77, 0.18);
+        transform: scale(0);
+        animation: mbnRippleAnim 0.5s ease-out forwards;
+        pointer-events: none;
+      }
+
+      @keyframes mbnRippleAnim {
+        to {
+          transform: scale(2.6);
+          opacity: 0;
+        }
+      }
+    }
+
+    /* Fade-up scroll reveal */
     .reveal {
       opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      transform: translateY(18px);
+      transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
     }
     .reveal.visible {
       opacity: 1;
       transform: translateY(0);
     }
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .btn, .room-card, .gal-item img { transition: none; }
-    }
 
-    footer {
-      background: var(--indigo-dark);
-      color: #EAE2D3;
-      padding: 2.75rem 0;
-      font-size: 0.92rem;
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal, .card, .btn, .mobile-bottom-nav, .mbn-indicator, .mbn-tab, .mbn-tab svg {
+        transition: none !important;
+        animation: none !important;
+        transform: none !important;
+      }
+      .reveal {
+        opacity: 1;
+      }
+      .mobile-bottom-nav.nav-hidden {
+        transform: none !important;
+      }
     }
-    footer h3 { color: #FFFFFF; }
   </style>
 </head>
 <body>
 
   <!-- 1. TOP DEMO BANNER -->
   <div class="demo-banner" role="region" aria-label="Demo notice">
-    <span data-i18n="demoBadge">DEMO ONLY</span>
-    <span style="background:none;color:inherit;padding:0;margin:0;font-weight:600;" data-i18n="demoBannerText">Design preview, not the official website. No payments are accepted here.</span>
+    <span data-i18n="banner_tag">DEMO ONLY:</span>
+    <span data-i18n="banner_text" style="color:inherit;font-weight:600;">design preview, not the official website. No payments are accepted here.</span>
   </div>
 
-  <!-- 2. STICKY NAVIGATION -->
+  <!-- 2. STICKY TOP NAV -->
   <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Amazing Grace Lodge Home">
+    <div class="nav-container">
+      <a href="#home" class="brand" aria-label="Amazing Grace Lodge Home">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="2.2"></circle>
+            <path d="M3 12.5L12 6l9 6.5"></path>
+            <path d="M5.5 11v8.5h13V11"></path>
+          </svg>
         </span>
-        <span>Amazing Grace Lodge</span>
+        <span class="brand-text">
+          <strong>Amazing Grace Lodge</strong>
+          <small>Kundasang, Sabah</small>
+        </span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#availability" data-i18n="navAvailability">Availability</a>
-        <a href="#rooms" data-i18n="navRooms">Rooms</a>
-        <a href="#events" data-i18n="navEvents">Events</a>
-        <a href="#gallery" data-i18n="navGallery">Gallery</a>
-        <a href="#offers" data-i18n="navOffers">Offers</a>
-        <a href="#facilities" data-i18n="navFacilities">Facilities</a>
-        <a href="#reviews" data-i18n="navReviews">Reviews</a>
-      </nav>
+      <ul class="nav-links" id="desktopNavLinks">
+        <li><a href="#availability" data-i18n="nav_avail">Availability</a></li>
+        <li><a href="#rooms" data-i18n="nav_rooms">Rooms</a></li>
+        <li><a href="#events" data-i18n="nav_events">Events</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+        <li><a href="#offers" data-i18n="nav_offers">Offers</a></li>
+        <li><a href="#facilities" data-i18n="nav_facilities">Facilities</a></li>
+        <li><a href="#reviews" data-i18n="nav_reviews">Reviews</a></li>
+      </ul>
 
       <div class="nav-actions">
         <div class="lang-switch" role="group" aria-label="Language switcher">
@@ -940,468 +1492,1883 @@
           <button type="button" class="lang-btn" data-lang="bm">BM</button>
           <button type="button" class="lang-btn" data-lang="zh">中文</button>
         </div>
-        <button type="button" class="btn btn-primary btn-sm" id="navBookBtn" data-i18n="navBook">Book</button>
+        <button type="button" class="btn btn-primary desktop-book-btn" onclick="openBookingModal()" data-i18n="nav_book">Book</button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Bottom Nav -->
-  <nav class="mobile-nav" aria-label="Mobile quick navigation">
-    <a href="#top">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-      <span data-i18n="mHome">Home</span>
-    </a>
-    <a href="#availability">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      <span data-i18n="mDates">Dates</span>
-    </a>
-    <a href="#rooms">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
-      <span data-i18n="mRooms">Rooms</span>
-    </a>
-    <a href="#events">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      <span data-i18n="mEvents">Events</span>
-    </a>
-    <button type="button" class="m-book" id="mobileBookBtn">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-      <span data-i18n="mBook">Book</span>
-    </button>
-  </nav>
-
-  <main id="top">
+  <main>
     <!-- 3. HERO -->
-    <section class="hero">
+    <section class="hero" id="home">
       <img
         class="hero-bg"
-        src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
-        alt="Morning sunrise light over highland mountain ridges"
+        src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80"
+        alt="Morning sunrise glowing over misty highland hills in Kundasang"
       />
       <div class="hero-overlay"></div>
       <div class="container hero-content">
-        <span class="eyebrow" data-i18n="heroEyebrow">Kampung Sinisian • Kundasang, Sabah</span>
-        <h1 data-i18n="heroHeadline">Wake up to the mountain. Gather in comfort.</h1>
-        <p class="lead" data-i18n="heroTagline">Mountain-view rooms and a hillside function hall for up to 35 guests in Kundasang — built for families, retreats, and peaceful highland stays.</p>
-
+        <span class="eyebrow" data-i18n="hero_eyebrow">Kundasang Hillside Stay &amp; Gathering Space</span>
+        <h1 data-i18n="hero_title">Wake up to the mountain. Gather in comfort.</h1>
+        <p data-i18n="hero_sub">Mountain-view rooms and a function hall for up to 35 guests in Kundasang — built for restful family stays, reunions, and small group retreats.</p>
+        
         <div class="hero-chips">
-          <span class="chip-hero" data-i18n="chipCheckin">Check-in 2:00 PM</span>
-          <span class="chip-hero" data-i18n="chipCheckout">Check-out 11:00 AM</span>
-          <span class="chip-hero" data-i18n="chipHall">Function hall up to 35 pax</span>
+          <span class="chip" data-i18n="chip_checkin">Check-in 2 PM</span>
+          <span class="chip" data-i18n="chip_checkout">Check-out 11 AM</span>
+          <span class="chip highlight" data-i18n="chip_hall">Function hall up to 35 pax</span>
         </div>
 
         <div class="hero-ctas">
-          <button type="button" class="btn btn-primary" id="heroBookBtn" data-i18n="ctaBookRoom">Book a room</button>
-          <a href="#events" class="btn btn-white-outline" data-i18n="ctaEnquireEvent">Enquire about an event</a>
+          <button type="button" class="btn btn-primary" onclick="openBookingModal()" data-i18n="cta_book_room">Book a room</button>
+          <a href="#events" class="btn btn-outline" style="background:rgba(255,255,255,0.92);border-color:transparent;" data-i18n="cta_enquire_event">Enquire about an event</a>
         </div>
-        <p class="photo-note" data-i18n="photoDisclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
+        <p class="photo-disclaimer" data-i18n="photo_disclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
       </div>
     </section>
 
     <!-- 4. AVAILABILITY CALENDAR -->
     <section id="availability" class="reveal">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="availEyebrow">Live Date Planner (Sample Data)</span>
-          <h2 data-i18n="availTitle">Check Room Availability</h2>
-          <p data-i18n="availSub">Tap your check-in date and check-out date on the calendar below. Booked dates shown are sample demo availability.</p>
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="avail_eyebrow">Live Date Planner (Sample Data)</span>
+          <h2 class="section-title" data-i18n="avail_title">Check Room Availability</h2>
+          <p class="section-sub" data-i18n="avail_sub">Tap your check-in date and check-out date below to see sample availability and estimated direct rates.</p>
         </div>
 
-        <div class="cal-layout">
-          <div class="card">
-            <div class="cal-top">
-              <div class="cal-nav">
-                <button type="button" id="calPrev" aria-label="Previous month">&larr;</button>
-                <div class="cal-month-label" id="calMonthLabel">Month Year</div>
-                <button type="button" id="calNext" aria-label="Next month">&rarr;</button>
-              </div>
+        <div class="avail-grid">
+          <div class="cal-box">
+            <div class="cal-controls">
               <div style="min-width:190px;">
-                <label for="calRoomSelect" class="sr-only" style="position:absolute;left:-9999px;" data-i18n="selectRoomLabel">Room type</label>
-                <select id="calRoomSelect" aria-label="Select room type">
+                <label for="calRoomSelect" class="label-sm" data-i18n="label_room_type">Room Type</label>
+                <select id="calRoomSelect" class="field-select">
                   <option value="studio">Studio (2 pax — RM 150 sample)</option>
                   <option value="double">Double Room (2 pax — RM 110 sample)</option>
                   <option value="twin">Twin Room (2 pax — RM 110 sample)</option>
                   <option value="quad">Quad Room (4 pax — RM 200 sample)</option>
                 </select>
               </div>
+              <div class="cal-nav">
+                <button type="button" id="calPrev" aria-label="Previous month">&lsaquo;</button>
+                <div class="cal-month-label" id="calMonthLabel">December 2026</div>
+                <button type="button" id="calNext" aria-label="Next month">&rsaquo;</button>
+              </div>
             </div>
 
-            <div class="cal-weekdays" id="calWeekdays"></div>
-            <div class="cal-days" id="calDays" role="grid" aria-label="Availability dates"></div>
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div class="cal-days" id="calDaysGrid" role="grid" aria-label="Availability calendar"></div>
 
             <div class="cal-legend">
-              <span class="legend-item"><i class="swatch avail"></i> <span data-i18n="legAvail">Available</span></span>
-              <span class="legend-item"><i class="swatch booked"></i> <span data-i18n="legBooked">Booked (sample)</span></span>
-              <span class="legend-item"><i class="swatch yours"></i> <span data-i18n="legYours">Your dates</span></span>
-              <span class="legend-item"><i class="swatch past"></i> <span data-i18n="legPast">Past</span></span>
+              <div class="legend-item"><span class="swatch avail"></span><span data-i18n="leg_avail">Available</span></div>
+              <div class="legend-item"><span class="swatch booked"></span><span data-i18n="leg_booked">Booked (sample)</span></div>
+              <div class="legend-item"><span class="swatch sel"></span><span data-i18n="leg_yours">Your dates</span></div>
+              <div class="legend-item"><span class="swatch past"></span><span data-i18n="leg_past">Past</span></div>
             </div>
           </div>
 
-          <div class="card">
-            <h3 data-i18n="staySummaryTitle">Your Stay Summary</h3>
-            <div class="row-2">
-              <div class="field">
-                <label for="calAdults" data-i18n="adultsLabel">Adults</label>
-                <select id="calAdults">
-                  <option value="1">1</option>
-                  <option value="2" selected>2</option>
-                  <option value="3">3</option>
-                  <option value="4">4</option>
-                  <option value="5">5+</option>
+          <div class="avail-summary">
+            <h3 data-i18n="sum_heading">Your Stay Summary</h3>
+            <div class="guest-row">
+              <div>
+                <label for="availAdults" class="label-sm" data-i18n="label_adults">Adults</label>
+                <select id="availAdults" class="field-select">
+                  <option value="1">1 Adult</option>
+                  <option value="2" selected>2 Adults</option>
+                  <option value="3">3 Adults</option>
+                  <option value="4">4 Adults</option>
                 </select>
               </div>
-              <div class="field">
-                <label for="calChildren" data-i18n="childrenLabel">Children</label>
-                <select id="calChildren">
-                  <option value="0" selected>0</option>
-                  <option value="1">1</option>
-                  <option value="2">2</option>
-                  <option value="3">3</option>
+              <div>
+                <label for="availChildren" class="label-sm" data-i18n="label_children">Children</label>
+                <select id="availChildren" class="field-select">
+                  <option value="0" selected>0 Children</option>
+                  <option value="1">1 Child</option>
+                  <option value="2">2 Children</option>
                 </select>
               </div>
             </div>
 
-            <div class="summary-box" id="calSummaryBox" aria-live="polite"></div>
+            <button type="button" class="btn btn-secondary" style="width:100%;" id="btnCheckAvail" data-i18n="btn_check_avail">Check availability</button>
 
-            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
-              <button type="button" class="btn btn-indigo" id="checkAvailBtn" data-i18n="btnCheckAvail">Check availability</button>
-              <button type="button" class="btn btn-primary" id="calBookDatesBtn" data-i18n="btnBookDates">Book these dates</button>
-              <a href="https://wa.me/60134567220" target="_blank" rel="noopener" class="btn btn-whatsapp" id="calWaBtn" data-i18n="btnAskWa">Ask on WhatsApp</a>
+            <div class="live-box" id="availLiveResult" aria-live="polite">
+              <p><strong data-i18n="res_dates_lbl">Selected dates:</strong> <span id="resDates">Select check-in &amp; check-out on calendar</span></p>
+              <p><strong data-i18n="res_room_lbl">Room &amp; Guests:</strong> <span id="resRoom">Studio • 2 Adults, 0 Children</span></p>
+              <p><strong data-i18n="res_est_lbl">Sample Estimate:</strong> <span id="resPrice">RM 150 / night (sample)</span></p>
+            </div>
+
+            <div style="display:grid;gap:10px;">
+              <button type="button" class="btn btn-primary" onclick="bookFromCalendar()" data-i18n="btn_book_dates">Book these dates</button>
+              <a id="calWaLink" href="https://wa.me/60134567220" target="_blank" rel="noopener" class="btn btn-whatsapp" data-i18n="btn_ask_wa">Ask on WhatsApp</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. ROOMS -->
-    <section id="rooms" class="reveal">
+    <!-- 5. ROOMS & 6. RATE TIERS -->
+    <section id="rooms" class="alt-bg reveal">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="roomsEyebrow">Hillside Accommodation</span>
-          <h2 data-i18n="roomsTitle">Room Types & Sample Rates</h2>
-          <p data-i18n="roomsSub">Clean, cosy mountain-facing rooms with easy access to the big common balcony and garden. All nightly rates shown are sample figures for this demo.</p>
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="rooms_eyebrow">Hillside Accommodation</span>
+          <h2 class="section-title" data-i18n="rooms_title">Rooms for Couples, Families &amp; Groups</h2>
+          <p class="section-sub" data-i18n="rooms_sub">Simple, clean mountain-facing rooms. All rates shown below are sample rates for this demo preview.</p>
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter rooms by capacity">
-          <button type="button" class="filter-chip active" data-pax-filter="all" data-i18n="filterAllRooms">All Rooms (4)</button>
-          <button type="button" class="filter-chip" data-pax-filter="2" data-i18n="filter2Pax">2 Pax</button>
-          <button type="button" class="filter-chip" data-pax-filter="4" data-i18n="filter4Pax">4 Pax (Family)</button>
+          <button type="button" class="filter-pill active" data-pax="all" data-i18n="filter_all">All Rooms</button>
+          <button type="button" class="filter-pill" data-pax="2" data-i18n="filter_2pax">2 Pax (Couples / Twin)</button>
+          <button type="button" class="filter-pill" data-pax="4" data-i18n="filter_4pax">4 Pax (Family / Group)</button>
         </div>
 
-        <div class="grid-4" id="roomsGrid"></div>
-        <p class="photo-note" data-i18n="photoDisclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
-      </div>
-    </section>
-
-    <!-- 6. RATE TIERS -->
-    <section id="rates" class="reveal">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="ratesEyebrow">Direct Booking Flexibility</span>
-          <h2 data-i18n="ratesTitle">Choose Your Rate Tier</h2>
-          <p data-i18n="ratesSub">Book direct with the lodge for clear terms without third-party OTA markups.</p>
+        <div class="rooms-grid" id="roomsGrid">
+          <!-- Rendered by JS -->
         </div>
+        <p class="photo-disclaimer" data-i18n="photo_disclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
 
-        <div class="grid-2">
-          <div class="card tier-card featured">
-            <span class="tier-pill" data-i18n="tierSaverBadge">Best Value</span>
-            <h3 data-i18n="tierSaverName">Direct Saver</h3>
-            <p style="color:var(--muted);" data-i18n="tierSaverDesc">Lowest direct sample rate for confirmed travel dates.</p>
-            <ul style="padding-left:1.2rem;margin:0.75rem 0 0;">
-              <li data-i18n="tierSaverP1">100% upfront payment upon confirmation</li>
-              <li data-i18n="tierSaverP2">Non-refundable</li>
-              <li data-i18n="tierSaverP3">One (1) free date change with at least 7 days' notice (subject to availability)</li>
+        <!-- 6. Rate Tiers -->
+        <div class="tiers-grid">
+          <div class="tier-card featured">
+            <span class="tier-badge" data-i18n="tier1_badge">Best Value</span>
+            <h3 data-i18n="tier1_title">Direct Saver Rate</h3>
+            <p class="section-sub" style="font-size:0.92rem;" data-i18n="tier1_sub">Standard sample room rate shown above.</p>
+            <ul class="tier-list">
+              <li data-i18n="tier1_li1">Best direct price (base sample rate)</li>
+              <li data-i18n="tier1_li2">100% upfront payment, non-refundable</li>
+              <li data-i18n="tier1_li3">One free date change with at least 7 days' notice</li>
             </ul>
           </div>
-
-          <div class="card tier-card">
-            <span class="tier-pill" style="background:var(--sage-light);color:var(--sage-dark);" data-i18n="tierFlexBadge">+15% Flexible</span>
-            <h3 data-i18n="tierFlexName">Instant Priority / Flexible</h3>
-            <p style="color:var(--muted);" data-i18n="tierFlexDesc">Extra peace of mind when highland weather or group schedules shift.</p>
-            <ul style="padding-left:1.2rem;margin:0.75rem 0 0;">
-              <li data-i18n="tierFlexP1">+15% on base room rate</li>
-              <li data-i18n="tierFlexP2">Free date change or cancellation up to 48 hours before check-in</li>
-              <li data-i18n="tierFlexP3">Priority room allocation on the hillside view wing</li>
+          <div class="tier-card">
+            <span class="tier-badge" style="background:var(--sage-soft);color:var(--sage-dark);" data-i18n="tier2_badge">+15% Flexibility</span>
+            <h3 data-i18n="tier2_title">Instant Priority / Flexible Rate</h3>
+            <p class="section-sub" style="font-size:0.92rem;" data-i18n="tier2_sub">+15% on sample room rate for changing plans.</p>
+            <ul class="tier-list">
+              <li data-i18n="tier2_li1">Priority room allocation &amp; early check-in request</li>
+              <li data-i18n="tier2_li2">Free date change up to 48 hours before check-in</li>
+              <li data-i18n="tier2_li3">Free cancellation up to 48 hours before check-in</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. EVENTS & FUNCTION HALL (CORE SECTION) -->
-    <section id="events" class="events-section reveal">
+    <!-- 7. EVENTS & FUNCTION HALL (KEY SECTION) -->
+    <section id="events" class="reveal">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="eventsEyebrow">Core Specialty • Group Gatherings</span>
-          <h2 data-i18n="eventsTitle">Function Hall & Group Events</h2>
-          <p data-i18n="eventsSub">Host family reunions, church or group retreats, birthdays, small workshops, seminars, team building, or intimate weddings overlooking the Kundasang hills.</p>
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="ev_eyebrow">Core Gathering Space</span>
+          <h2 class="section-title" data-i18n="ev_title">Function Hall &amp; Group Events</h2>
+          <p class="section-sub" data-i18n="ev_sub">Host your family reunion, church or community retreat, birthday, or small seminar in the cool Kundasang air — with rooms right upstairs.</p>
         </div>
 
-        <!-- Hall Showcase Card -->
-        <div class="hall-hero-card">
-          <div class="hall-img-box">
-            <img
-              src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1000&q=80"
-              alt="Bright indoor gathering hall with long tables for workshops and family meals"
-              loading="lazy"
-            />
-            <div class="cap-badge" data-i18n="hallCapBadge">Up to 35 pax (sample capacity — confirm)</div>
+        <div class="events-hero-grid">
+          <div>
+            <div class="hall-media">
+              <img
+                src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1100&q=80"
+                alt="Long banquet dining tables set up for a group gathering"
+                loading="lazy"
+              />
+              <div class="hall-cap-badge" data-i18n="ev_cap_badge">Up to 35 pax (sample capacity — to confirm)</div>
+            </div>
+            <p class="photo-disclaimer" data-i18n="photo_disclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
           </div>
 
-          <div class="hall-details">
-            <h3 data-i18n="hallCardTitle">Hillside Function Hall</h3>
-            <p style="color:var(--muted);font-size:0.94rem;" data-i18n="hallCardIntro">Designed for close-knit groups who want both sleeping rooms and a dedicated indoor gathering space in one quiet hillside compound.</p>
-
-            <strong style="font-size:0.86rem;color:var(--indigo);text-transform:uppercase;letter-spacing:0.04em;" data-i18n="seatingHeading">Seating Layouts (Sample Capacity)</strong>
+          <div>
+            <h3 data-i18n="ev_layouts_title">Seating Layouts (Sample Capacity — To Confirm)</h3>
             <div class="seating-grid">
-              <div class="seat-box"><strong>30–35</strong><span data-i18n="seatBanquet">Banquet</span></div>
-              <div class="seat-box"><strong>35</strong><span data-i18n="seatTheatre">Theatre</span></div>
-              <div class="seat-box"><strong>24–28</strong><span data-i18n="seatClassroom">Classroom</span></div>
-              <div class="seat-box"><strong>35</strong><span data-i18n="seatStanding">Standing</span></div>
+              <div class="seat-box">
+                <strong data-i18n="seat_banquet">Banquet / Long Table</strong>
+                <span>Up to 30–35 pax (sample)</span>
+              </div>
+              <div class="seat-box">
+                <strong data-i18n="seat_theatre">Theatre Rows</strong>
+                <span>Up to 35 pax (sample)</span>
+              </div>
+              <div class="seat-box">
+                <strong data-i18n="seat_classroom">Classroom / Workshop</strong>
+                <span>Up to 24 pax (sample)</span>
+              </div>
+              <div class="seat-box">
+                <strong data-i18n="seat_standing">Casual Standing / Mingle</strong>
+                <span>Up to 35 pax (sample)</span>
+              </div>
             </div>
 
-            <strong style="font-size:0.86rem;color:var(--indigo);text-transform:uppercase;letter-spacing:0.04em;" data-i18n="eventTypesHeading">Suitable Event Types</strong>
-            <div class="room-tags" style="margin-bottom:1rem;">
-              <span class="tag" data-i18n="evType1">Family Reunions</span>
-              <span class="tag" data-i18n="evType2">Church & Group Retreats</span>
-              <span class="tag" data-i18n="evType3">Birthdays</span>
-              <span class="tag" data-i18n="evType4">Workshops & Seminars</span>
-              <span class="tag" data-i18n="evType5">Team Building</span>
-              <span class="tag" data-i18n="evType6">Small Weddings</span>
+            <h4 style="margin-top:16px;" data-i18n="ev_types_title">Ideal Event Types</h4>
+            <div class="tag-cloud">
+              <span data-i18n="ev_t1">Family Reunions</span>
+              <span data-i18n="ev_t2">Church &amp; Group Retreats</span>
+              <span data-i18n="ev_t3">Birthday Celebrations</span>
+              <span data-i18n="ev_t4">Small Workshops &amp; Seminars</span>
+              <span data-i18n="ev_t5">Team Building</span>
+              <span data-i18n="ev_t6">Small Gatherings</span>
             </div>
 
-            <div style="background:var(--cream);border:1px solid var(--border);border-radius:10px;padding:0.8rem 0.95rem;font-size:0.88rem;">
-              <strong style="color:var(--indigo);" data-i18n="hallIncludedTitle">Included / Available (to confirm with owner):</strong>
-              <p style="margin:0.35rem 0 0;color:var(--charcoal);" data-i18n="hallIncludedList">Tables and chairs, access to shared kitchen (available to rent), BBQ areas, big common balcony, and free private on-site parking.</p>
-            </div>
+            <h4 data-i18n="ev_inc_title">Included &amp; Available Spaces (All marked "to confirm")</h4>
+            <ul class="tier-list">
+              <li>Tables and chairs setup <em>(to confirm)</em></li>
+              <li>Shared kitchen rental access <em>(to confirm)</em></li>
+              <li>Outdoor BBQ areas &amp; garden seating <em>(to confirm)</em></li>
+              <li>Big common balcony with mountain air <em>(to confirm)</em></li>
+              <li>Free private on-site parking <em>(to confirm)</em></li>
+            </ul>
           </div>
         </div>
-        <p class="photo-note" style="margin-top:-1rem;margin-bottom:1.75rem;" data-i18n="photoDisclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
 
         <!-- Event Enquiry Form + Group Stay Estimator -->
-        <div class="grid-2">
-          <!-- Interactive Event Enquiry Form -->
-          <div class="card">
-            <h3 data-i18n="evFormTitle">Direct Event Enquiry</h3>
-            <p style="font-size:0.9rem;color:var(--muted);" data-i18n="evFormSub">Fill in your gathering details to generate an instant WhatsApp enquiry message for the lodge team.</p>
+        <div class="events-tools-grid">
+          <div class="panel-card">
+            <h3 style="margin-bottom:6px;" data-i18n="ev_form_title">Direct Event &amp; Hall Enquiry</h3>
+            <p class="section-sub" style="font-size:0.9rem;margin-bottom:18px;" data-i18n="ev_form_sub">Fill in your event details to generate a pre-filled WhatsApp message directly to Amazing Grace Lodge.</p>
 
             <form id="eventEnquiryForm">
-              <div class="row-2">
-                <div class="field">
-                  <label for="evType" data-i18n="evFieldType">Event Type</label>
-                  <select id="evType">
+              <div class="form-grid-2">
+                <div>
+                  <label for="evType" class="label-sm" data-i18n="ev_lbl_type">Event Type</label>
+                  <select id="evType" class="field-select">
                     <option value="Family Reunion">Family Reunion</option>
                     <option value="Church / Group Retreat">Church / Group Retreat</option>
                     <option value="Birthday Celebration">Birthday Celebration</option>
                     <option value="Workshop / Seminar">Workshop / Seminar</option>
                     <option value="Team Building">Team Building</option>
-                    <option value="Small Wedding / Gathering">Small Wedding / Gathering</option>
+                    <option value="Small Gathering">Small Gathering</option>
                   </select>
                 </div>
-                <div class="field">
-                  <label for="evDate" data-i18n="evFieldDate">Preferred Date</label>
-                  <input type="date" id="evDate" class="input" required />
+                <div>
+                  <label for="evDate" class="label-sm" data-i18n="ev_lbl_date">Preferred Event Date</label>
+                  <input type="date" id="evDate" class="field-input" required />
                 </div>
               </div>
 
-              <div class="row-2">
-                <div class="field">
-                  <label for="evGuests" data-i18n="evFieldGuests">Number of Guests</label>
-                  <input type="number" id="evGuests" class="input" min="1" max="150" value="25" required />
+              <div class="form-grid-2">
+                <div>
+                  <label for="evGuests" class="label-sm" data-i18n="ev_lbl_guests">Number of Guests</label>
+                  <input type="number" id="evGuests" class="field-input" min="1" max="100" value="25" required />
+                  <div class="warn-text" id="evCapWarn" data-i18n="ev_cap_warn">Heads up: Hall sample limit is 35 pax. Please confirm overflow options with the host.</div>
                 </div>
-                <div class="field">
-                  <label for="evCatering" data-i18n="evFieldCatering">Catering Needed?</label>
-                  <select id="evCatering">
-                    <option value="No, self-cater / rent kitchen">No (self-cater / rent kitchen)</option>
-                    <option value="Yes, breakfast / meals needed">Yes (enquire meal options)</option>
-                    <option value="BBQ setup only">BBQ setup only</option>
+                <div>
+                  <label for="evCatering" class="label-sm" data-i18n="ev_lbl_catering">Catering / Kitchen Plan</label>
+                  <select id="evCatering" class="field-select">
+                    <option value="Self-catering (rent shared kitchen)">Self-catering (rent shared kitchen)</option>
+                    <option value="BBQ session">BBQ session</option>
+                    <option value="External caterer">Bringing external caterer</option>
+                    <option value="Ask host for local catering options">Ask host for local catering options</option>
                   </select>
                 </div>
               </div>
 
-              <div id="evCapWarning" class="warn-box" style="display:none;" role="alert" data-i18n="evCapWarnText">
-                Note: Guest count exceeds the 35-pax sample hall capacity. Please confirm seating or split-area arrangements with the owner.
-              </div>
-
-              <div class="row-2">
-                <div class="field">
-                  <label for="evNeedRooms" data-i18n="evFieldNeedRooms">Need Overnight Rooms?</label>
-                  <select id="evNeedRooms">
-                    <option value="Yes">Yes</option>
-                    <option value="No">No (Hall / Day event only)</option>
+              <div class="form-grid-2">
+                <div>
+                  <label for="evNeedRooms" class="label-sm" data-i18n="ev_lbl_need_rooms">Need Overnight Rooms?</label>
+                  <select id="evNeedRooms" class="field-select">
+                    <option value="Yes">Yes, we need rooms</option>
+                    <option value="No">No, hall/day use only</option>
                   </select>
                 </div>
-                <div class="field" id="evRoomCountWrap">
-                  <label for="evRoomCount" data-i18n="evFieldRoomCount">How Many Rooms?</label>
-                  <input type="number" id="evRoomCount" class="input" min="1" max="20" value="6" />
+                <div id="evRoomCountWrap">
+                  <label for="evRoomCount" class="label-sm" data-i18n="ev_lbl_how_many">How Many Rooms?</label>
+                  <input type="number" id="evRoomCount" class="field-input" min="1" max="20" value="6" />
                 </div>
               </div>
 
-              <div class="row-2">
-                <div class="field">
-                  <label for="evName" data-i18n="evFieldName">Your Name *</label>
-                  <input type="text" id="evName" class="input" placeholder="e.g. Sarah Lim" required />
+              <div class="form-grid-2">
+                <div>
+                  <label for="evName" class="label-sm" data-i18n="ev_lbl_name">Your Name *</label>
+                  <input type="text" id="evName" class="field-input" placeholder="e.g. Sarah Lim" required />
                 </div>
-                <div class="field">
-                  <label for="evPhone" data-i18n="evFieldPhone">WhatsApp Number *</label>
-                  <input type="tel" id="evPhone" class="input" placeholder="e.g. 012-345 6789" required />
+                <div>
+                  <label for="evPhone" class="label-sm" data-i18n="ev_lbl_wa">Your WhatsApp Number *</label>
+                  <input type="tel" id="evPhone" class="field-input" placeholder="e.g. 012-345 6789" required />
                 </div>
               </div>
 
-              <div class="field">
-                <label for="evNotes" data-i18n="evFieldNotes">Event Notes / Layout Preference</label>
-                <textarea id="evNotes" class="input" rows="2" placeholder="Schedule, AV needs, or special requests..."></textarea>
+              <div style="margin-bottom:16px;">
+                <label for="evNotes" class="label-sm" data-i18n="ev_lbl_notes">Notes / Schedule / Setup Requests</label>
+                <textarea id="evNotes" rows="3" class="field-textarea" placeholder="Tell us your arrival time, seating layout preference, or questions..."></textarea>
               </div>
 
-              <button type="submit" class="btn btn-whatsapp" style="width:100%;" data-i18n="evSubmitWa">Send enquiry on WhatsApp</button>
+              <button type="submit" class="btn btn-whatsapp" style="width:100%;" data-i18n="ev_btn_send">Send enquiry on WhatsApp</button>
             </form>
           </div>
 
           <!-- Group Stay Estimator -->
-          <div class="card">
-            <span class="eyebrow" data-i18n="estEyebrow">Quick Room Mix Planner</span>
-            <h3 data-i18n="estTitle">Group Stay Estimator</h3>
-            <p style="font-size:0.9rem;color:var(--muted);" data-i18n="estSub">Estimate how many rooms your group needs and view a sample accommodation total (excluding hall hire).</p>
+          <div class="panel-card" style="background:var(--cream);border-color:var(--sage);">
+            <span class="eyebrow" data-i18n="est_eyebrow">Quick Budget Tool</span>
+            <h3 style="margin-bottom:6px;" data-i18n="est_title">Group Stay Estimator</h3>
+            <p class="section-sub" style="font-size:0.9rem;margin-bottom:18px;" data-i18n="est_sub">Estimate an ideal room mix and sample accommodation total for your group.</p>
 
-            <div class="row-2">
-              <div class="field">
-                <label for="estGuests" data-i18n="estGuestsLabel">Total Group Guests</label>
-                <input type="number" id="estGuests" class="input" min="2" max="60" value="20" />
+            <div class="form-grid-2">
+              <div>
+                <label for="estGuests" class="label-sm" data-i18n="est_guests">Total Guests</label>
+                <input type="number" id="estGuests" class="field-input" min="2" max="40" value="16" />
               </div>
-              <div class="field">
-                <label for="estNights" data-i18n="estNightsLabel">Number of Nights</label>
-                <input type="number" id="estNights" class="input" min="1" max="14" value="2" />
+              <div>
+                <label for="estNights" class="label-sm" data-i18n="est_nights">Number of Nights</label>
+                <input type="number" id="estNights" class="field-input" min="1" max="14" value="2" />
               </div>
             </div>
 
-            <div class="summary-box" id="estOutput" aria-live="polite"></div>
+            <div class="live-box" style="background:var(--white);" id="estOutput">
+              <!-- Populated by JS -->
+            </div>
 
-            <p style="font-size:0.82rem;color:var(--muted);" data-i18n="estNote">Sample calculation uses Quad (RM 200), Studio (RM 150), and Double/Twin (RM 110) sample rates. Hall hire rate is separate and confirmed directly with the owner.</p>
-            <button type="button" class="btn btn-outline btn-sm" id="applyEstToFormBtn" data-i18n="estCopyToForm">Use this room count in Event Enquiry</button>
+            <button type="button" class="btn btn-primary" style="width:100%;" onclick="applyEstimatorToEvent()" data-i18n="est_apply_btn">Use this room count in Event Form</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 8. OFFERS -->
-    <section id="offers" class="reveal">
+    <!-- 8. OFFERS & 9. ADD-ONS -->
+    <section id="offers" class="alt-bg reveal">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="offersEyebrow">Direct-Only Savings</span>
-          <h2 data-i18n="offersTitle">Stay Longer & Promo Codes</h2>
-          <p data-i18n="offersSub">Only the single best eligible discount applies per booking. Discounts apply to room nights only — never to add-ons, hall hire, or the security deposit.</p>
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="off_eyebrow">Direct Booking Perks</span>
+          <h2 class="section-title" data-i18n="off_title">Stay Longer &amp; Direct Promo Codes</h2>
+          <p class="section-sub" data-i18n="off_sub">Only the single best room discount applies automatically at checkout. Promos apply to room rates only (not add-ons, hall hire, or security deposit).</p>
         </div>
 
         <div class="grid-4">
-          <div class="card">
-            <span class="tier-pill">AUTO</span>
-            <h3 data-i18n="off1Title">3+ Nights: 5% Off</h3>
-            <p style="font-size:0.9rem;color:var(--muted);" data-i18n="off1Desc">Automatically applied when you book 3 or 4 consecutive nights.</p>
+          <div class="offer-card">
+            <h3 data-i18n="off1_t">3+ Nights Stay</h3>
+            <p style="font-size:0.92rem;color:var(--muted);margin-top:6px;" data-i18n="off1_d">Automatic <strong>5% off</strong> sample room rates for 3 or 4 nights.</p>
+            <span class="promo-code">AUTO 5%</span>
           </div>
-          <div class="card">
-            <span class="tier-pill">AUTO</span>
-            <h3 data-i18n="off2Title">5+ Nights: 10% Off</h3>
-            <p style="font-size:0.9rem;color:var(--muted);" data-i18n="off2Desc">Automatically applied for extended highland stays of 5 nights or more.</p>
+          <div class="offer-card">
+            <h3 data-i18n="off2_t">5+ Nights Extended</h3>
+            <p style="font-size:0.92rem;color:var(--muted);margin-top:6px;" data-i18n="off2_d">Automatic <strong>10% off</strong> sample room rates for 5 nights or more.</p>
+            <span class="promo-code">AUTO 10%</span>
           </div>
-          <div class="card">
-            <span class="tier-pill" style="background:var(--indigo);color:#FFFFFF;">DIRECT10</span>
-            <h3 data-i18n="off3Title">Code DIRECT10: 10% Off</h3>
-            <p style="font-size:0.9rem;color:var(--muted);" data-i18n="off3Desc">Enter <strong>DIRECT10</strong> in the booking window for 10% off room nights.</p>
+          <div class="offer-card">
+            <h3 data-i18n="off3_t">Direct Saver Code</h3>
+            <p style="font-size:0.92rem;color:var(--muted);margin-top:6px;" data-i18n="off3_d">Apply code at booking for <strong>10% off</strong> your room stay.</p>
+            <span class="promo-code">DIRECT10</span>
           </div>
-          <div class="card">
-            <span class="tier-pill" style="background:var(--sage-dark);color:#FFFFFF;">WEEKDAY</span>
-            <h3 data-i18n="off4Title">Code WEEKDAY: 12% Off</h3>
-            <p style="font-size:0.9rem;color:var(--muted);" data-i18n="off4Desc">Enter <strong>WEEKDAY</strong> for 12% off Sun–Thu nights in your stay.</p>
+          <div class="offer-card">
+            <h3 data-i18n="off4_t">Weekday Escape</h3>
+            <p style="font-size:0.92rem;color:var(--muted);margin-top:6px;" data-i18n="off4_d"><strong>12% off</strong> when all stay nights fall on Sun–Thu.</p>
+            <span class="promo-code">WEEKDAY</span>
+          </div>
+        </div>
+
+        <!-- 9. Add-ons -->
+        <div style="margin-top:52px;">
+          <h3 style="font-size:1.5rem;margin-bottom:8px;" data-i18n="add_title">Optional Stay &amp; Gathering Add-Ons (Sample Rates)</h3>
+          <p class="section-sub" style="margin-bottom:22px;font-size:0.95rem;" data-i18n="add_sub">Add these during room booking or request them for your group gathering.</p>
+          <div class="grid-4">
+            <div class="addon-card">
+              <div>
+                <h4 data-i18n="add1_t">Shared Kitchen Rental</h4>
+                <p style="font-size:0.88rem;color:var(--muted);margin:6px 0;" data-i18n="add1_d">Cook your own highland steamboat or group meals.</p>
+              </div>
+              <strong style="color:var(--indigo);">RM 50 / stay (sample)</strong>
+            </div>
+            <div class="addon-card">
+              <div>
+                <h4 data-i18n="add2_t">BBQ Pit &amp; Set</h4>
+                <p style="font-size:0.88rem;color:var(--muted);margin:6px 0;" data-i18n="add2_d">Outdoor BBQ grill access, tongs &amp; starter charcoal.</p>
+              </div>
+              <strong style="color:var(--indigo);">RM 40 / session (sample)</strong>
+            </div>
+            <div class="addon-card">
+              <div>
+                <h4 data-i18n="add3_t">Simple Breakfast Pack</h4>
+                <p style="font-size:0.88rem;color:var(--muted);margin:6px 0;" data-i18n="add3_d">Morning local breakfast &amp; hot coffee/tea per guest.</p>
+              </div>
+              <strong style="color:var(--indigo);">RM 15 / pax / night (sample)</strong>
+            </div>
+            <div class="addon-card">
+              <div>
+                <h4 data-i18n="add4_t">Firewood Bundle</h4>
+                <p style="font-size:0.88rem;color:var(--muted);margin:6px 0;" data-i18n="add4_d">Extra firewood for chilly Kundasang evenings.</p>
+              </div>
+              <strong style="color:var(--indigo);">RM 25 / bundle (sample)</strong>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 9. ADD-ONS -->
-    <section id="addons" class="reveal">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="addonsEyebrow">Optional Extras (Sample Rates)</span>
-          <h2 data-i18n="addonsTitle">Lodge Add-Ons</h2>
-          <p data-i18n="addonsSub">Add kitchen access, BBQ gear, or breakfast to your room booking. All prices below are sample figures to confirm with the host.</p>
-        </div>
-
-        <div class="grid-4">
-          <div class="card">
-            <h3 data-i18n="addKitchenName">Shared Kitchen Rental</h3>
-            <div class="price-tag">RM 50 <span class="price-sub" data-i18n="addKitchenUnit">per day (sample)</span></div>
-            <p style="font-size:0.88rem;color:var(--muted);margin-top:0.5rem;" data-i18n="addKitchenDesc">Access to shared cooking facilities for family or group meal prep.</p>
-          </div>
-          <div class="card">
-            <h3 data-i18n="addBbqName">BBQ Pit & Set</h3>
-            <div class="price-tag">RM 40 <span class="price-sub" data-i18n="addBbqUnit">per session (sample)</span></div>
-            <p style="font-size:0.88rem;color:var(--muted);margin-top:0.5rem;" data-i18n="addBbqDesc">Outdoor BBQ pit setup in the garden area for cool Kundasang evenings.</p>
-          </div>
-          <div class="card">
-            <h3 data-i18n="addBfastName">Simple Breakfast</h3>
-            <div class="price-tag">RM 15 <span class="price-sub" data-i18n="addBfastUnit">per pax / day (sample)</span></div>
-            <p style="font-size:0.88rem;color:var(--muted);margin-top:0.5rem;" data-i18n="addBfastDesc">Morning meal option before heading out to Kinabalu Park or Desa Farm.</p>
-          </div>
-          <div class="card">
-            <h3 data-i18n="addWoodName">Firewood Bundle</h3>
-            <div class="price-tag">RM 20 <span class="price-sub" data-i18n="addWoodUnit">per bundle (sample)</span></div>
-            <p style="font-size:0.88rem;color:var(--muted);margin-top:0.5rem;" data-i18n="addWoodDesc">Dry firewood bundle for evening BBQ or outdoor gathering warmth.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. GALLERY -->
+    <!-- 10. GALLERY WITH LIGHTBOX -->
     <section id="gallery" class="reveal">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="galEyebrow">Visual Preview</span>
-          <h2 data-i18n="galTitle">Gallery</h2>
-          <p data-i18n="galSub">Illustrative placeholder photos showing the highland sunrise mood, cosy bedrooms, hall gatherings, and garden BBQ spaces.</p>
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="gal_eyebrow">Visual Preview</span>
+          <h2 class="section-title" data-i18n="gal_title">Lodge, Mountain &amp; Gathering Gallery</h2>
+          <p class="photo-disclaimer" data-i18n="photo_disclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Filter gallery photos">
-          <button type="button" class="filter-chip active" data-gal-filter="all" data-i18n="galAll">All</button>
-          <button type="button" class="filter-chip" data-gal-filter="mountain" data-i18n="galMountain">Mountain View</button>
-          <button type="button" class="filter-chip" data-gal-filter="rooms" data-i18n="galRooms">Rooms</button>
-          <button type="button" class="filter-chip" data-gal-filter="hall" data-i18n="galHall">Hall & Events</button>
-          <button type="button" class="filter-chip" data-gal-filter="garden" data-i18n="galGarden">Garden & BBQ</button>
+        <div class="filter-bar" id="galFilterBar" role="group" aria-label="Gallery category filter">
+          <button type="button" class="filter-pill active" data-cat="all" data-i18n="gal_all">All</button>
+          <button type="button" class="filter-pill" data-cat="mountain" data-i18n="gal_mtn">Mountain View</button>
+          <button type="button" class="filter-pill" data-cat="rooms" data-i18n="gal_rooms">Rooms</button>
+          <button type="button" class="filter-pill" data-cat="hall" data-i18n="gal_hall">Hall &amp; Events</button>
+          <button type="button" class="filter-pill" data-cat="garden" data-i18n="gal_garden">Garden &amp; BBQ</button>
         </div>
 
-        <div class="gallery-grid" id="galleryGrid"></div>
-        <p class="photo-note" data-i18n="photoDisclaimer">Illustrative placeholder photos, replace with owner photos with permission.</p>
-      </div>
-    </section>
-
-    <!-- 11. FACILITIES -->
-    <section id="facilities" class="reveal">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="facEyebrow">Property Amenities</span>
-          <h2 data-i18n="facTitle">Facilities at Amazing Grace Lodge</h2>
-          <p data-i18n="facSub">Essential comforts for families, road-trippers, and retreat groups.</p>
-        </div>
-
-        <div class="grid-3">
-          <div class="icon-card"><div class="icon-circle">WiFi</div><div><strong data-i18n="fac1">Free WiFi</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac1d">Complimentary wireless internet across rooms and common spaces.</div></div></div>
-          <div class="icon-card"><div class="icon-circle">P</div><div><strong data-i18n="fac2">Free Private Parking</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac2d">On-site hillside parking close to the lodge entrance.</div></div></div>
-          <div class="icon-card"><div class="icon-circle">⛰</div><div><strong data-i18n="fac3">Big Common Balcony</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac3d">Wide shared viewing deck facing the mountain ridge.</div></div></div>
-          <div class="icon-card"><div class="icon-circle">🌿</div><div><strong data-i18n="fac4">Garden & Outdoor Seating</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac4d">Fresh highland air with outdoor tables and garden greenery.</div></div></div>
-          <div class="icon-card"><div class="icon-circle">🔥</div><div><strong data-i18n="fac5">BBQ Areas</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac5d">Dedicated outdoor grilling spots for evening group dinners.</div></div></div>
-          <div class="icon-card"><div class="icon-circle">🍳</div><div><strong data-i18n="fac6">Shared Lounge & Kitchen (Rentable)</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac6d">Relax in the shared lounge or rent the shared kitchen for self-catering.</div></div></div>
-          <div class="icon-card"><div class="icon-circle">🍽</div><div><strong data-i18n="fac7">Dining Area (to confirm)</strong><div style="font-size:0.86rem;color:var(--muted);" data-i18n="fac7d">Group dining / restaurant availability to be confirmed with the owner.</div></div></div>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated by JS -->
         </div>
       </div>
     </section>
 
-    <!-- 12. HOUSE RULES & TIPS -->
-    <section id="rules" class="reveal">
+    <!-- 11. FACILITIES, 12. HOUSE RULES, 13. NEARBY -->
+    <section id="facilities" class="alt-bg reveal">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow" data-i18n="rulesEyebrow">Good to Know</span>
-          <h2 data-i18n="rulesTitle">House Rules & Highland Travel Tips</h2>
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="fac_eyebrow">Confirmed Amenities</span>
+          <h2 class="section-title" data-i18n="fac_title">Lodge Facilities</h2>
+          <p class="section-sub" data-i18n="fac_sub">Practical comforts for families and groups staying on the hillside.</p>
         </div>
 
-        <div class="grid-3">
-          <div class="card">
-            <h3 data-i18n="rule1T">Check-In & Check-Out</h3>
-            <p style="font-size:0.92rem;margin:0;" data-i18n="rule1D">Check-in from <strong>2:00 PM</strong>. Check-out by <strong>11:0
+        <div class="fac-grid">
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Free WiFi</strong><br><small style="color:var(--muted);">Throughout lodge &amp; hall</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Free Private Parking</strong><br><small style="color:var(--muted);">On-site hillside parking</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Hillside Garden</strong><br><small style="color:var(--muted);">Cool morning walks</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Shared Lounge</strong><br><small style="color:var(--muted);">Indoor group seating</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Shared Kitchen (Rent)</strong><br><small style="color:var(--muted);">Available to rent for groups</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>BBQ Areas</strong><br><small style="color:var(--muted);">Evening grill spots</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Outdoor Seating</strong><br><small style="color:var(--muted);">Fresh highland breeze</small></div></div>
+          <div class="fac-item"><span class="fac-icon">✓</span><div><strong>Big Common Balcony</strong><br><small style="color:var(--muted);">Mountain-facing deck</small></div></div>
+          <div class="fac-item" style="border-style:dashed;"><span class="fac-icon" style="background:var(--gold-soft);color:var(--indigo);">?</span><div><strong>Dining Area</strong><br><small style="color:var(--sage-dark);font-weight:700;">To confirm with owner</small></div></div>
+        </div>
+
+        <!-- 12. House Rules & 13. Nearby -->
+        <div class="two-col" style="margin-top:48px;">
+          <div class="panel-card">
+            <h3 style="margin-bottom:12px;" data-i18n="rules_title">House Rules &amp; Hillside Arrival Tips</h3>
+            <ul class="list-clean">
+              <li><strong>Check-in / Check-out</strong><span>2:00 PM / 11:00 AM</span></li>
+              <li><strong>Security Deposit</strong><span>RM 50 sample (refundable)</span></li>
+              <li><strong>Quiet Hours</strong><span>After 10:00 PM</span></li>
+              <li><strong>Pets</strong><span>Not allowed</span></li>
+              <li><strong>Hill Road Access</strong><span style="text-align:right;">One-way road on a hill — arrive in daylight</span></li>
+              <li><strong>Packing Tip</strong><span>Bring a warm jacket (cool highland nights)</span></li>
+            </ul>
+          </div>
+
+          <div class="panel-card">
+            <h3 style="margin-bottom:6px;" data-i18n="near_title">Nearby Kundasang Attractions</h3>
+            <p style="font-size:0.84rem;color:var(--muted);margin-bottom:10px;" data-i18n="near_note">Approximate sample distances. Expect crisp 15°C–22°C mountain weather.</p>
+            <ul class="list-clean">
+              <li><span>Kundasang Market</span><strong>~0.7 km (sample)</strong></li>
+              <li><span>Giant Cabbage Roundabout</span><strong>~0.7 km (sample)</strong></li>
+              <li><span>Kundasang War Memorial</span><strong>~0.8–1.0 km (sample)</strong></li>
+              <li><span>Desa Cattle Dairy Farm</span><strong>~5.0 km (sample)</strong></li>
+              <li><span>Kinabalu Park Entrance</span><strong>~5.0 km (sample)</strong></li>
+              <li><span>Kota Kinabalu City</span><strong>~96 km / ~2 hrs (sample)</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. REVIEWS -->
+    <section id="reviews" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="rev_eyebrow">Guest Impressions</span>
+          <h2 class="section-title" data-i18n="rev_title">What Guests Love About the Stay</h2>
+          <p class="demo-badge" data-i18n="rev_disclaimer">Sample reviews for this demo, not real guest testimonials</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Opening the bedroom window at 6 AM to a clear Mount Kinabalu view was unforgettable. Simple, clean, and peaceful."</p>
+            <p style="margin-top:12px;font-size:0.84rem;font-weight:700;color:var(--indigo);">— Aiman &amp; Family (Sample)</p>
+          </div>
+          <div class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Friendly staff and very smooth check-in. Having private parking right near the lodge door made unloading luggage easy."</p>
+            <p style="margin-top:12px;font-size:0.84rem;font-weight:700;color:var(--indigo);">— Rachel T. (Sample)</p>
+          </div>
+          <div class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"A peaceful hillside stay just a couple of minutes from Kundasang town. The big common balcony is great for morning coffee."</p>
+            <p style="margin-top:12px;font-size:0.84rem;font-weight:700;color:var(--indigo);">— Kelvin &amp; Group (Sample)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. LOCATION & 16. OWNER DEMO -->
+    <section id="location" class="alt-bg reveal">
+      <div class="container">
+        <div class="two-col">
+          <!-- 15. Location -->
+          <div class="panel-card">
+            <span class="eyebrow" data-i18n="loc_eyebrow">Getting Here</span>
+            <h2 class="section-title" style="font-size:1.75rem;" data-i18n="loc_title">Location &amp; Direct Contact</h2>
+            <p style="margin-bottom:14px;"><strong>Amazing Grace Lodge</strong><br>Jalan Sinisian, Kampung Sinisian, 89308 Kundasang, Ranau, Sabah, Malaysia<br><span style="color:var(--muted);font-size:0.9rem;">(~1.3 km from Kundasang town centre — sample distance)</span></p>
+            <p style="margin-bottom:18px;"><strong>WhatsApp / Phone:</strong> <a href="https://wa.me/60134567220" target="_blank" rel="noopener" style="color:var(--indigo);font-weight:700;">013-456 7220</a></p>
+
+            <div style="background:#FFF8E7;border-left:4px solid var(--gold);padding:12px 14px;border-radius:6px;font-size:0.9rem;margin-bottom:20px;">
+              <strong>Access Note:</strong> The entrance road is one-way and the lodge is on a hill. We strongly recommend arriving in daylight.
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <a href="https://wa.me/60134567220" target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp 013-456 7220</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Jalan+Sinisian+Kampung+Sinisian+89308+Kundasang+Sabah" target="_blank" rel="noopener" class="btn btn-outline">Open in Google Maps</a>
+              <a href="https://waze.com/ul?q=Jalan%20Sinisian%20Kundasang%20Sabah" target="_blank" rel="noopener" class="btn btn-outline">Open in Waze</a>
+            </div>
+          </div>
+
+          <!-- 16. Owner Demo: OTA Savings + Fake QR -->
+          <div class="panel-card">
+            <span class="demo-badge">DEMO ONLY - no real payment</span>
+            <h3 style="margin-bottom:6px;" data-i18n="own_title">Owner Preview: Direct Booking Savings</h3>
+            <p style="font-size:0.9rem;color:var(--muted);margin-bottom:14px;">See how much commission Amazing Grace Lodge keeps when guests book direct instead of via OTAs.</p>
+
+            <div class="form-grid-2">
+              <div>
+                <label for="otaRate" class="label-sm">Avg Nightly Rate (RM)</label>
+                <input type="number" id="otaRate" class="field-input" value="140" min="50" />
+              </div>
+              <div>
+                <label for="otaBookings" class="label-sm">Direct Bookings / Month</label>
+                <input type="number" id="otaBookings" class="field-input" value="25" min="1" />
+              </div>
+              <div>
+                <label for="otaNights" class="label-sm">Avg Nights / Booking</label>
+                <input type="number" id="otaNights" class="field-input" value="2" min="1" />
+              </div>
+              <div>
+                <label for="otaComm" class="label-sm">OTA Commission (%)</label>
+                <input type="number" id="otaComm" class="field-input" value="15" min="1" max="40" />
+              </div>
+            </div>
+
+            <div class="live-box" id="otaResult">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="qr-box">
+              <div class="demo-badge" style="margin-bottom:4px;">DEMO ONLY - no real payment</div>
+              <div style="font-weight:700;color:var(--indigo);font-size:0.95rem;">Scan to Book (Front Desk Standee Preview)</div>
+              <!-- DECORATIVE PLACEHOLDER SVG QR (NOT SCANNABLE) -->
+              <svg class="fake-qr-svg" viewBox="0 0 120 120" role="img" aria-label="Sample decorative QR placeholder, not scannable">
+                <rect width="120" height="120" fill="#FFFFFF"/>
+                <!-- 3 Finder Squares -->
+                <rect x="8" y="8" width="28" height="28" fill="none" stroke="#24344D" stroke-width="5"/>
+                <rect x="15" y="15" width="14" height="14" fill="#24344D"/>
+                <rect x="84" y="8" width="28" height="28" fill="none" stroke="#24344D" stroke-width="5"/>
+                <rect x="91" y="15" width="14" height="14" fill="#24344D"/>
+                <rect x="8" y="84" width="28" height="28" fill="none" stroke="#24344D" stroke-width="5"/>
+                <rect x="15" y="91" width="14" height="14" fill="#24344D"/>
+                <!-- Decorative Non-functional Modules -->
+                <g fill="#24344D">
+                  <rect x="46" y="10" width="6" height="6"/><rect x="58" y="10" width="12" height="6"/>
+                  <rect x="46" y="22" width="12" height="6"/><rect x="66" y="22" width="6" height="12"/>
+                  <rect x="10" y="46" width="12" height="6"/><rect x="28" y="46" width="6" height="12"/>
+                  <rect x="46" y="46" width="28" height="28" rx="4" fill="#E3A93B"/>
+                  <text x="60" y="63" font-size="8" font-weight="bold" text-anchor="middle" fill="#192538">DEMO</text>
+                  <rect x="84" y="46" width="6" height="12"/><rect x="96" y="52" width="14" height="6"/>
+                  <rect x="46" y="84" width="6" height="12"/><rect x="58" y="90" width="12" height="6"/>
+                  <rect x="84" y="84" width="12" height="6"/><rect x="102" y="84" width="8" height="12"/>
+                  <rect x="84" y="102" width="26" height="8"/>
+                </g>
+              </svg>
+              <div style="font-size:0.78rem;font-weight:700;color:var(--danger);">SAMPLE QR - DEMO ONLY (not scannable)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 17. FOOTER -->
+  <footer>
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;">
+        <div>
+          <h3>Amazing Grace Lodge</h3>
+          <p>Jalan Sinisian, Kampung Sinisian, 89308 Kundasang, Ranau, Sabah, Malaysia</p>
+          <p style="margin-top:4px;">WhatsApp: 013-456 7220</p>
+        </div>
+        <div>
+          <span class="demo-badge">DEMO ONLY — Not the official website</span>
+          <p style="font-size:0.84rem;max-width:360px;">All room rates, hall capacities, calendar availability, bank details, and QR codes on this page are illustrative sample placeholders.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Amazing Grace Lodge (Demo Preview)</span>
+        <span>Interactive Web Demo crafted by <strong>@_HSTUDIO24</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STEP 6: SMOOTH MOBILE BOTTOM NAVIGATION BAR (<= 900px) -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Main">
+    <ul class="mbn-list" id="mbnList">
+      <div class="mbn-indicator" id="mbnIndicator" aria-hidden="true"></div>
+      <li>
+        <a href="#home" class="mbn-tab active" data-tab="0" data-target="home" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="4.2" r="1.8"></circle>
+            <path d="M3.5 12L12 5.8L20.5 12"></path>
+            <path d="M6 10.5V19.5H18V10.5"></path>
+          </svg>
+          <span data-i18n="mbn_home">Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="#availability" class="mbn-tab" data-tab="1" data-target="availability">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="17" height="16" rx="2.5"></rect>
+            <path d="M8 2.8V6.2"></path>
+            <path d="M16 2.8V6.2"></path>
+            <path d="M3.5 9.5H20.5"></path>
+          </svg>
+          <span data-i18n="mbn_dates">Dates</span>
+        </a>
+      </li>
+      <li>
+        <a href="#rooms" class="mbn-tab" data-tab="2" data-target="rooms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 18V8.5C3 7.4 3.9 6.5 5 6.5H19C20.1 6.5 21 7.4 21 8.5V18"></path>
+            <path d="M3 14.5H21"></path>
+            <path d="M6.5 11H10.5V14.5H6.5Z"></path>
+            <path d="M13.5 11H17.5V14.5H13.5Z"></path>
+          </svg>
+          <span data-i18n="mbn_rooms">Rooms</span>
+        </a>
+      </li>
+      <li>
+        <a href="#events" class="mbn-tab" data-tab="3" data-target="events">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9.5L12 4.5L21 9.5"></path>
+            <circle cx="8.5" cy="13.5" r="2"></circle>
+            <circle cx="15.5" cy="13.5" r="2"></circle>
+            <path d="M5 19.5C5 17.6 6.6 16.2 8.5 16.2C10.4 16.2 12 17.6 12 19.5"></path>
+            <path d="M12 19.5C12 17.6 13.6 16.2 15.5 16.2C17.4 16.2 19 17.6 19 19.5"></path>
+          </svg>
+          <span data-i18n="mbn_events">Events</span>
+        </a>
+      </li>
+      <li>
+        <button type="button" class="mbn-tab book-cta" data-tab="4" onclick="openBookingModal()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8.5" cy="14.5" r="3.5"></circle>
+            <path d="M11.2 12L19.5 4.5"></path>
+            <path d="M16.5 7.2L19 9.7"></path>
+            <path d="M18.5 5.4L20.5 7.4"></path>
+          </svg>
+          <span data-i18n="mbn_book">Book</span>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- STEP 4: 2-STEP BOOKING MODAL -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bkModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="demo-badge" style="margin-bottom:2px;">DEMO ONLY — Sample Rates</span>
+          <h3 id="bkModalTitle">Direct Room Booking</h3>
+        </div>
+        <button type="button" class="modal-close" onclick="closeBookingModal()" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- STEP 1 -->
+        <div id="bkStep1">
+          <div class="form-grid-2">
+            <div>
+              <label for="bkRoom" class="label-sm">Room Type</label>
+              <select id="bkRoom" class="field-select" onchange="recalcBooking()">
+                <option value="studio">Studio (2 pax, kitchen — RM 150 sample)</option>
+                <option value="double">Double Room (2 pax — RM 110 sample)</option>
+                <option value="twin">Twin Room (2 pax — RM 110 sample)</option>
+                <option value="quad">Quad Room (4 pax — RM 200 sample)</option>
+              </select>
+            </div>
+            <div>
+              <label for="bkTier" class="label-sm">Rate Tier</label>
+              <select id="bkTier" class="field-select" onchange="recalcBooking()">
+                <option value="saver">Direct Saver (Base sample rate)</option>
+                <option value="flex">Instant Priority / Flexible (+15%)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <label for="bkCheckin" class="label-sm">Check-in Date</label>
+              <input type="date" id="bkCheckin" class="field-input" onchange="recalcBooking()" />
+            </div>
+            <div>
+              <label for="bkCheckout" class="label-sm">Check-out Date</label>
+              <input type="date" id="bkCheckout" class="field-input" onchange="recalcBooking()" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <span class="label-sm">Adults</span>
+              <div class="stepper">
+                <button type="button" onclick="stepGuest('adults', -1)" aria-label="Decrease adults">-</button>
+                <span id="bkAdultsVal">2</span>
+                <button type="button" onclick="stepGuest('adults', 1)" aria-label="Increase adults">+</button>
+              </div>
+            </div>
+            <div>
+              <span class="label-sm">Children</span>
+              <div class="stepper">
+                <button type="button" onclick="stepGuest('children', -1)" aria-label="Decrease children">-</button>
+                <span id="bkChildrenVal">0</span>
+                <button type="button" onclick="stepGuest('children', 1)" aria-label="Increase children">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin:14px 0;">
+            <span class="label-sm">Optional Add-Ons (Sample)</span>
+            <label style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:0.92rem;">
+              <input type="checkbox" id="addKitchen" onchange="recalcBooking()" /> Shared Kitchen Rental (+RM 50 / stay)
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:0.92rem;">
+              <input type="checkbox" id="addBbq" onchange="recalcBooking()" /> BBQ Pit &amp; Set (+RM 40 / session)
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:0.92rem;">
+              <input type="checkbox" id="addBreakfast" onchange="recalcBooking()" /> Simple Breakfast Pack (+RM 15 / pax / night)
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:0.92rem;">
+              <input type="checkbox" id="addFirewood" onchange="recalcBooking()" /> Firewood Bundle (+RM 25)
+            </label>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <label for="bkName" class="label-sm">Guest Full Name *</label>
+              <input type="text" id="bkName" class="field-input" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="bkPhone" class="label-sm">WhatsApp Number *</label>
+              <input type="tel" id="bkPhone" class="field-input" placeholder="e.g. 013-456 7220" required />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <label for="bkArrival" class="label-sm">Est. Arrival Time (2 PM – 10 PM)</label>
+              <select id="bkArrival" class="field-select">
+                <option value="2:00 PM">2:00 PM (Daylight recommended)</option>
+                <option value="3:00 PM">3:00 PM (Daylight recommended)</option>
+                <option value="4:00 PM">4:00 PM (Daylight recommended)</option>
+                <option value="5:00 PM">5:00 PM (Before dusk)</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="9:00 PM">9:00 PM (Before 10 PM quiet hours)</option>
+              </select>
+            </div>
+            <div>
+              <label for="bkPromo" class="label-sm">Promo Code</label>
+              <div style="display:flex;gap:6px;">
+                <input type="text" id="bkPromo" class="field-input" placeholder="DIRECT10 or WEEKDAY" />
+                <button type="button" class="btn btn-secondary" onclick="applyPromoCode()">Apply</button>
+              </div>
+              <small id="promoMsg" style="font-size:0.78rem;color:var(--sage-dark);font-weight:700;"></small>
+            </div>
+          </div>
+
+          <div style="margin-bottom:14px;">
+            <label for="bkNotes" class="label-sm">Special Requests</label>
+            <input type="text" id="bkNotes" class="field-input" placeholder="Mountain-facing request, baby cot question, etc." />
+          </div>
+
+          <div class="live-box" id="bkSummaryBox">
+            <!-- Running total populated by JS -->
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <button type="button" class="btn btn-whatsapp" onclick="sendBookingWhatsApp()">Send this booking on WhatsApp</button>
+            <button type="button" class="btn btn-primary" onclick="goToStep2()">Proceed to Demo Payment &rarr;</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: DEMO PAYMENT & VOUCHER -->
+        <div id="bkStep2" style="display:none;">
+          <button type="button" class="btn btn-outline" style="margin-bottom:14px;padding:6px 14px;min-height:36px;" onclick="backToStep1()">&larr; Back to Details</button>
+
+          <div style="background:#FFF0D4;border:1.5px solid var(--gold);padding:12px 14px;border-radius:10px;margin-bottom:16px;">
+            <strong>DEMO ONLY - no real payment</strong>
+            <p style="font-size:0.86rem;margin-top:4px;">Do not transfer real money. Below are placeholder bank details and a non-scannable sample QR for demonstration purposes only.</p>
+          </div>
+
+          <div class="two-col" style="align-items:center;margin-bottom:18px;">
+            <div class="panel-card" style="padding:16px;">
+              <span class="demo-badge">DEMO ONLY - no real payment</span>
+              <p style="font-size:0.9rem;"><strong>Bank:</strong> Sample Bank</p>
+              <p style="font-size:0.9rem;"><strong>Account Name:</strong> Amazing Grace Lodge (Demo)</p>
+              <p style="font-size:0.9rem;margin-bottom:10px;"><strong>Account No:</strong> <code style="font-weight:700;">0000 0000 0000</code></p>
+              <button type="button" class="btn btn-outline" style="padding:6px 12px;min-height:36px;font-size:0.85rem;" onclick="copyFakeBank()">Copy Account Number</button>
+              <div id="step2TotalBox" style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);font-size:0.9rem;"></div>
+            </div>
+
+            <div class="qr-box" style="padding:14px;">
+              <span class="demo-badge">DEMO ONLY - no real payment</span>
+              <svg class="fake-qr-svg" style="width:135px;height:135px;" viewBox="0 0 120 120" role="img" aria-label="Sample DuitNow QR placeholder, not scannable">
+                <rect width="120" height="120" fill="#FFFFFF"/>
+                <rect x="8" y="8" width="28" height="28" fill="none" stroke="#24344D" stroke-width="5"/>
+                <rect x="15" y="15" width="14" height="14" fill="#24344D"/>
+                <rect x="84" y="8" width="28" height="28" fill="none" stroke="#24344D" stroke-width="5"/>
+                <rect x="91" y="15" width="14" height="14" fill="#24344D"/>
+                <rect x="8" y="84" width="28" height="28" fill="none" stroke="#24344D" stroke-width="5"/>
+                <rect x="15" y="91" width="14" height="14" fill="#24344D"/>
+                <rect x="44" y="44" width="32" height="32" rx="4" fill="#E3A93B"/>
+                <text x="60" y="63" font-size="8" font-weight="bold" text-anchor="middle" fill="#192538">SAMPLE</text>
+                <rect x="46" y="12" width="24" height="6" fill="#24344D"/>
+                <rect x="12" y="48" width="6" height="24" fill="#24344D"/>
+                <rect x="90" y="48" width="16" height="6" fill="#24344D"/>
+                <rect x="48" y="92" width="24" height="6" fill="#24344D"/>
+                <rect x="88" y="88" width="18" height="18" fill="#24344D"/>
+              </svg>
+              <div style="font-size:0.74rem;font-weight:700;color:var(--danger);">SAMPLE QR - DEMO ONLY (not scannable)</div>
+            </div>
+          </div>
+
+          <div style="margin-bottom:16px;">
+            <label for="receiptInput" class="label-sm">Optional: Upload Sample Receipt Image (Local Preview Only)</label>
+            <input type="file" id="receiptInput" accept="image/*" class="field-input" style="padding:8px;" onchange="handleReceiptUpload(event)" />
+            <div id="receiptPreviewWrap" style="display:none;margin-top:10px;align-items:center;gap:12px;">
+              <img id="receiptPreviewImg" alt="Uploaded demo receipt preview" style="width:72px;height:72px;object-fit:cover;border-radius:8px;border:1px solid var(--border);" />
+              <button type="button" class="btn btn-outline" style="padding:6px 12px;min-height:36px;" onclick="removeReceipt()">Remove Receipt</button>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary" style="width:100%;" onclick="generateVoucher()">Generate Demo Booking Voucher</button>
+
+          <!-- Generated E-Voucher -->
+          <div id="voucherOutputWrap" style="display:none;">
+            <div class="voucher-card" id="voucherCardDisplay">
+              <!-- Populated by JS -->
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+              <button type="button" class="btn btn-secondary" onclick="downloadVoucherPNG()">Save PNG</button>
+              <button type="button" class="btn btn-outline" onclick="shareVoucher()">Share</button>
+              <button type="button" class="btn btn-whatsapp" onclick="sendVoucherWhatsApp()">Send to WhatsApp</button>
+              <button type="button" class="btn btn-outline" onclick="copyVoucherSummary()">Copy Summary</button>
+              <button type="button" class="btn btn-outline" style="border-color:var(--danger);color:var(--danger);" onclick="deleteSavedVoucher()">Delete Saved Voucher</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+    <div class="modal-dialog lightbox-dialog">
+      <div class="modal-head" style="background:var(--indigo-dark);border-color:rgba(255,255,255,0.15);color:var(--white);">
+        <span id="lbTitle" style="font-weight:700;">Gallery Preview</span>
+        <button type="button" class="modal-close" onclick="closeLightbox()" aria-label="Close lightbox">&times;</button>
+      </div>
+      <div class="lightbox-img-wrap" id="lbSwipeArea">
+        <button type="button" class="lb-nav lb-prev" onclick="navLightbox(-1)" aria-label="Previous photo">&lsaquo;</button>
+        <img id="lbImage" src="" alt="" />
+        <button type="button" class="lb-nav lb-next" onclick="navLightbox(1)" aria-label="Next photo">&rsaquo;</button>
+      </div>
+      <div style="padding:14px 20px;font-size:0.86rem;color:#E6DFD3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+        <span id="lbCaptionText"></span>
+        <span style="font-style:italic;opacity:0.8;">Illustrative placeholder photo, replace with owner photo with permission.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toastEl" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =========================================================
+       1. DATA & TRANSLATIONS (EN / BM / ZH)
+       ========================================================= */
+    const WA_BASE = "https://wa.me/60134567220";
+
+    const ROOMS_DATA = [
+      {
+        id: "studio",
+        name: "Studio",
+        pax: 2,
+        price: 150,
+        features: ["2 Pax", "Private Kitchen", "Mountain-facing", "Bidet (selected)"],
+        img: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80",
+        alt: "Cosy wooden highland studio room with warm morning light"
+      },
+      {
+        id: "double",
+        name: "Double Room",
+        pax: 2,
+        price: 110,
+        features: ["2 Pax", "1 Double Bed", "Balcony access (selected)", "Free WiFi"],
+        img: "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=900&q=80",
+        alt: "Clean comfortable double bedroom in a hillside lodge"
+      },
+      {
+        id: "twin",
+        name: "Twin Room",
+        pax: 2,
+        price: 110,
+        features: ["2 Pax", "2 Single Beds", "Ideal for friends/retreats", "Bidet (selected)"],
+        img: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=80",
+        alt: "Bright twin bedroom with two single beds"
+      },
+      {
+        id: "quad",
+        name: "Quad Room",
+        pax: 4,
+        price: 200,
+        features: ["4 Pax", "Family / Group layout", "Mountain-facing", "Balcony (selected)"],
+        img: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80",
+        alt: "Spacious family quad room suitable for four guests"
+      }
+    ];
+
+    const GALLERY_DATA = [
+      { cat: "mountain", title: "Morning Sunrise Over Highland Hills", src: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "mountain", title: "Misty Kundasang Valley View", src: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "rooms", title: "Studio Room with Kitchenette", src: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "rooms", title: "Comfortable Double Room", src: "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "hall", title: "Function Hall Banquet Setup (Up to 35 Pax Sample)", src: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "hall", title: "Group Gathering & Workshop Table", src: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "garden", title: "Evening BBQ & Outdoor Seating", src: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" },
+      { cat: "garden", title: "Hillside Garden & Morning Air", src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=80" }
+    ];
+
+    const I18N = {
+      en: {
+        banner_tag: "DEMO ONLY:",
+        banner_text: "design preview, not the official website. No payments are accepted here.",
+        nav_avail: "Availability", nav_rooms: "Rooms", nav_events: "Events", nav_gallery: "Gallery",
+        nav_offers: "Offers", nav_facilities: "Facilities", nav_reviews: "Reviews", nav_book: "Book",
+        hero_eyebrow: "Kundasang Hillside Stay & Gathering Space",
+        hero_title: "Wake up to the mountain. Gather in comfort.",
+        hero_sub: "Mountain-view rooms and a function hall for up to 35 guests in Kundasang — built for restful family stays, reunions, and small group retreats.",
+        chip_checkin: "Check-in 2 PM", chip_checkout: "Check-out 11 AM", chip_hall: "Function hall up to 35 pax",
+        cta_book_room: "Book a room", cta_enquire_event: "Enquire about an event",
+        photo_disclaimer: "Illustrative placeholder photos, replace with owner photos with permission.",
+        avail_eyebrow: "Live Date Planner (Sample Data)", avail_title: "Check Room Availability",
+        avail_sub: "Tap your check-in date and check-out date below to see sample availability and estimated direct rates.",
+        rooms_eyebrow: "Hillside Accommodation", rooms_title: "Rooms for Couples, Families & Groups",
+        rooms_sub: "Simple, clean mountain-facing rooms. All rates shown below are sample rates for this demo preview.",
+        ev_eyebrow: "Core Gathering Space", ev_title: "Function Hall & Group Events",
+        ev_sub: "Host your family reunion, church or community retreat, birthday, or small seminar in the cool Kundasang air — with rooms right upstairs.",
+        ev_cap_badge: "Up to 35 pax (sample capacity — to confirm)",
+        off_eyebrow: "Direct Booking Perks", off_title: "Stay Longer & Direct Promo Codes",
+        gal_eyebrow: "Visual Preview", gal_title: "Lodge, Mountain & Gathering Gallery",
+        fac_eyebrow: "Confirmed Amenities", fac_title: "Lodge Facilities",
+        rev_eyebrow: "Guest Impressions", rev_title: "What Guests Love About the Stay",
+        loc_eyebrow: "Getting Here", loc_title: "Location & Direct Contact",
+        mbn_home: "Home", mbn_dates: "Dates", mbn_rooms: "Rooms", mbn_events: "Events", mbn_book: "Book"
+      },
+      bm: {
+        banner_tag: "DEMO SAHAJA:",
+        banner_text: "pratonton reka bentuk, bukan laman web rasmi. Tiada bayaran diterima di sini.",
+        nav_avail: "Kekosongan", nav_rooms: "Bilik", nav_events: "Acara", nav_gallery: "Galeri",
+        nav_offers: "Tawaran", nav_facilities: "Kemudahan", nav_reviews: "Ulasan", nav_book: "Tempah",
+        hero_eyebrow: "Penginapan Lereng Bukit & Ruang Perhimpunan Kundasang",
+        hero_title: "Bangun menghadap gunung. Berkumpul dengan selesa.",
+        hero_sub: "Bilik pemandangan gunung dan dewan serbaguna sehingga 35 tetamu di Kundasang — sesuai untuk keluarga, hari keluarga dan retret kumpulan kecil.",
+        chip_checkin: "Daftar masuk 2 PTG", chip_checkout: "Daftar keluar 11 PG", chip_hall: "Dewan sehingga 35 pax",
+        cta_book_room: "Tempah bilik", cta_enquire_event: "Pertanyaan acara & dewan",
+        photo_disclaimer: "Gambar hiasan contoh sahaja, gantikan dengan gambar sebenar pemilik dengan kebenaran.",
+        avail_eyebrow: "Perancang Tarikh (Data Contoh)", avail_title: "Semak Kekosongan Bilik",
+        avail_sub: "Pilih tarikh daftar masuk dan daftar keluar di bawah untuk anggaran kadar terus (contoh).",
+        rooms_eyebrow: "Penginapan Lereng Bukit", rooms_title: "Bilik untuk Pasangan, Keluarga & Kumpulan",
+        rooms_sub: "Bilik bersih menghadap gunung. Semua harga adalah kadar contoh untuk pratonton demo ini.",
+        ev_eyebrow: "Ruang Perhimpunan Utama", ev_title: "Dewan Serbaguna & Acara Kumpulan",
+        ev_sub: "Anjurkan perjumpaan keluarga, retret gereja/komuniti, hari jadi atau seminar kecil dalam udara sejuk Kundasang.",
+        ev_cap_badge: "Sehingga 35 pax (kapasiti contoh — untuk pengesahan)",
+        off_eyebrow: "Kelebihan Tempahan Terus", off_title: "Diskaun Menginap Lama & Kod Promo",
+        gal_eyebrow: "Pratonton Visual", gal_title: "Galeri Penginapan, Gunung & Dewan",
+        fac_eyebrow: "Kemudahan Disahkan", fac_title: "Kemudahan Penginapan",
+        rev_eyebrow: "Pandangan Tetamu", rev_title: "Apa yang Tetamu Gemari",
+        loc_eyebrow: "Lokasi Kami", loc_title: "Alamat & Hubungi Terus",
+        mbn_home: "Utama", mbn_dates: "Tarikh", mbn_rooms: "Bilik", mbn_events: "Acara", mbn_book: "Tempah"
+      },
+      zh: {
+        banner_tag: "仅限演示：",
+        banner_text: "此为设计预览页面，非官方网站，不接受任何真实付款。",
+        nav_avail: "空房日历", nav_rooms: "客房类型", nav_events: "活动礼堂", nav_gallery: "相册图库",
+        nav_offers: "优惠活动", nav_facilities: "配套设施", nav_reviews: "住客评价", nav_book: "立即预订",
+        hero_eyebrow: "昆达山山坡民宿与聚会空间",
+        hero_title: "推窗见神山，舒适齐相聚。",
+        hero_sub: "位于沙巴昆达山的山景客房与可容纳高达35人的多功能礼堂——专为家庭度假、亲友聚会及小型团建营会打造。",
+        chip_checkin: "入住 2:00 PM", chip_checkout: "退房 11:00 AM", chip_hall: "礼堂可容纳高达 35 人",
+        cta_book_room: "预订客房", cta_enquire_event: "咨询活动与礼堂",
+        photo_disclaimer: "示意图占位照片，正式上线前请替换为业主授权实拍照片。",
+        avail_eyebrow: "日期查询（示例数据）", avail_title: "查询空房日期",
+        avail_sub: "点击下方日历选择入住与退房日期，查看示例空房状态与直订估价。",
+        rooms_eyebrow: "山坡住宿", rooms_title: "适合情侣、家庭与团体的客房",
+        rooms_sub: "整洁舒适的山景客房。以下标价均为演示示例价格。",
+        ev_eyebrow: "核心聚会空间", ev_title: "多功能礼堂与团体活动",
+        ev_sub: "在清凉的昆达山空气中举办家庭聚会、教会或团体营会、生日派对及小型工作坊。",
+        ev_cap_badge: "最多 35 人（示例容量 — 待确认）",
+        off_eyebrow: "直订专属优惠", off_title: "连住折扣与优惠码",
+        gal_eyebrow: "视觉预览", gal_title: "民宿、山景与礼堂相册",
+        fac_eyebrow: "已确认设施", fac_title: "民宿配套设施",
+        rev_eyebrow: "住客印象", rev_title: "住客喜爱的亮点",
+        loc_eyebrow: "交通位置", loc_title: "地址与直接联系",
+        mbn_home: "首页", mbn_dates: "日期", mbn_rooms: "客房", mbn_events: "活动", mbn_book: "预订"
+      }
+    };
+
+    /* =========================================================
+       2. LANGUAGE SWITCHER (Translates all visible UI)
+       ========================================================= */
+    let currentLang = "en";
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentLang = btn.dataset.lang;
+        document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b === btn));
+        document.documentElement.lang = currentLang === "zh" ? "zh-Hans" : currentLang;
+        const dict = I18N[currentLang];
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        showToast(currentLang === "en" ? "Language: English" : currentLang === "bm" ? "Bahasa: Melayu" : "语言：简体中文");
+      });
+    });
+
+    /* =========================================================
+       3. AVAILABILITY CALENDAR LOGIC (Sample Booked Dates)
+       ========================================================= */
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    let viewYear = today.getFullYear();
+    let viewMonth = today.getMonth();
+    let selCheckin = null;
+    let selCheckout = null;
+
+    // Sample booked day-of-month offsets per room
+    const SAMPLE_BOOKED = {
+      studio: [4, 5, 14, 15, 24, 25],
+      double: [7, 8, 19, 20, 27],
+      twin: [2, 3, 12, 21, 22],
+      quad: [6, 13, 14, 25, 26]
+    };
+
+    function fmtDateISO(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function parseISO(str) {
+      if (!str) return null;
+      const [y, m, d] = str.split("-").map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function isDayBooked(roomId, dateObj) {
+      const bookedDays = SAMPLE_BOOKED[roomId] || [];
+      return bookedDays.includes(dateObj.getDate());
+    }
+
+    function renderCalendar() {
+      const grid = document.getElementById("calDaysGrid");
+      const label = document.getElementById("calMonthLabel");
+      const roomId = document.getElementById("calRoomSelect").value;
+      const monthNames = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+      label.textContent = `${monthNames[viewMonth]} ${viewYear}`;
+      grid.innerHTML = "";
+
+      const firstDay = new Date(viewYear, viewMonth, 1).getDay();
+      const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+
+      for (let i = 0; i < firstDay; i++) {
+        const empty = document.createElement("div");
+        empty.className = "cal-day empty";
+        grid.appendChild(empty);
+      }
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const d = new Date(viewYear, viewMonth, day);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = day;
+        btn.className = "cal-day";
+
+        if (d < today) {
+          btn.classList.add("past");
+          btn.disabled = true;
+        } else if (isDayBooked(roomId, d)) {
+          btn.classList.add("booked");
+          btn.disabled = true;
+          btn.title = "Booked (sample)";
+        } else {
+          btn.classList.add("available");
+          if (selCheckin && d.getTime() === selCheckin.getTime()) btn.classList.add("selected");
+          if (selCheckout && d.getTime() === selCheckout.getTime()) btn.classList.add("selected");
+          if (selCheckin && selCheckout && d > selCheckin && d < selCheckout) btn.classList.add("in-range");
+
+          btn.addEventListener("click", () => handleDateTap(d));
+        }
+        grid.appendChild(btn);
+      }
+      updateAvailSummary();
+    }
+
+    function handleDateTap(d) {
+      const roomId = document.getElementById("calRoomSelect").value;
+      if (!selCheckin || (selCheckin && selCheckout)) {
+        selCheckin = d;
+        selCheckout = null;
+      } else if (d <= selCheckin) {
+        selCheckin = d;
+        selCheckout = null;
+      } else {
+        // Ensure no booked dates sit inside the range
+        let cursor = new Date(selCheckin);
+        let blocked = false;
+        while (cursor < d) {
+          if (isDayBooked(roomId, cursor)) { blocked = true; break; }
+          cursor.setDate(cursor.getDate() + 1);
+        }
+        if (blocked) {
+          showToast("Range includes a sample booked date. Pick clear dates.");
+          selCheckin = d;
+          selCheckout = null;
+        } else {
+          selCheckout = d;
+        }
+      }
+      renderCalendar();
+    }
+
+    function updateAvailSummary() {
+      const roomId = document.getElementById("calRoomSelect").value;
+      const room = ROOMS_DATA.find(r => r.id === roomId);
+      const adults = document.getElementById("availAdults").value;
+      const children = document.getElementById("availChildren").value;
+
+      document.getElementById("resRoom").textContent = `${room.name} • ${adults} Adults, ${children} Children`;
+
+      let nights = 1;
+      if (selCheckin && selCheckout) {
+        nights = Math.round((selCheckout - selCheckin) / 86400000);
+        document.getElementById("resDates").textContent = `${fmtDateISO(selCheckin)} → ${fmtDateISO(selCheckout)} (${nights} night${nights > 1 ? "s" : ""})`;
+        document.getElementById("resPrice").textContent = `RM ${room.price * nights} total sample (RM ${room.price}/night)`;
+      } else if (selCheckin) {
+        document.getElementById("resDates").textContent = `${fmtDateISO(selCheckin)} → Tap check-out date`;
+        document.getElementById("resPrice").textContent = `RM ${room.price} / night (sample)`;
+      } else {
+        document.getElementById("resDates").textContent = "Select check-in & check-out on calendar";
+        document.getElementById("resPrice").textContent = `RM ${room.price} / night (sample)`;
+      }
+
+      const msg = encodeURIComponent(
+        `Hi Amazing Grace Lodge! I'd like to ask about availability (DEMO enquiry):\nRoom: ${room.name}\nDates: ${selCheckin ? fmtDateISO(selCheckin) : "Flexible"} to ${selCheckout ? fmtDateISO(selCheckout) : "Flexible"}\nGuests: ${adults} Adults, ${children} Children`
+      );
+      document.getElementById("calWaLink").href = `${WA_BASE}?text=${msg}`;
+    }
+
+    document.getElementById("calPrev").addEventListener("click", () => {
+      viewMonth--;
+      if (viewMonth < 0) { viewMonth = 11; viewYear--; }
+      renderCalendar();
+    });
+    document.getElementById("calNext").addEventListener("click", () => {
+      viewMonth++;
+      if (viewMonth > 11) { viewMonth = 0; viewYear++; }
+      renderCalendar();
+    });
+    document.getElementById("calRoomSelect").addEventListener("change", () => {
+      selCheckin = null; selCheckout = null;
+      renderCalendar();
+    });
+    document.getElementById("availAdults").addEventListener("change", updateAvailSummary);
+    document.getElementById("availChildren").addEventListener("change", updateAvailSummary);
+    document.getElementById("btnCheckAvail").addEventListener("click", () => {
+      updateAvailSummary();
+      showToast("Sample availability updated!");
+    });
+
+    function bookFromCalendar() {
+      const roomId = document.getElementById("calRoomSelect").value;
+      openBookingModal(roomId, selCheckin ? fmtDateISO(selCheckin) : null, selCheckout ? fmtDateISO(selCheckout) : null);
+    }
+
+    /* =========================================================
+       4. ROOMS RENDER & PAX FILTER
+       ========================================================= */
+    function renderRooms(paxFilter = "all") {
+      const grid = document.getElementById("roomsGrid");
+      const filtered = paxFilter === "all" ? ROOMS_DATA : ROOMS_DATA.filter(r => String(r.pax) === paxFilter);
+      grid.innerHTML = filtered.map(room => `
+        <article class="card">
+          <div class="room-img-wrap">
+            <img src="${room.img}" alt="${room.alt}" loading="lazy" />
+            <span class="room-pax-badge">Up to ${room.pax} Pax</span>
+          </div>
+          <div class="room-body">
+            <div class="room-title-row">
+              <h3>${room.name}</h3>
+              <div class="room-price">
+                <strong>RM ${room.price}</strong>
+                <span>sample / night</span>
+              </div>
+            </div>
+            <ul class="room-features">
+              ${room.features.map(f => `<li>${f}</li>`).join("")}
+            </ul>
+            <button type="button" class="btn btn-primary" onclick="openBookingModal('${room.id}')">Details &amp; Book</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll("#rooms .filter-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll("#rooms .filter-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        renderRooms(pill.dataset.pax);
+      });
+    });
+
+    /* =========================================================
+       5. EVENTS ENQUIRY FORM & GROUP STAY ESTIMATOR
+       ========================================================= */
+    const evGuestsInput = document.getElementById("evGuests");
+    evGuestsInput.addEventListener("input", () => {
+      const val = parseInt(evGuestsInput.value, 10) || 0;
+      document.getElementById("evCapWarn").style.display = val > 35 ? "block" : "none";
+    });
+
+    document.getElementById("evNeedRooms").addEventListener("change", (e) => {
+      document.getElementById("evRoomCountWrap").style.display = e.target.value === "Yes" ? "block" : "none";
+    });
+
+    // Default event date = 14 days from today
+    const defEvDate = new Date(today);
+    defEvDate.setDate(defEvDate.getDate() + 14);
+    document.getElementById("evDate").value = fmtDateISO(defEvDate);
+
+    document.getElementById("eventEnquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const type = document.getElementById("evType").value;
+      const date = document.getElementById("evDate").value;
+      const guests = document.getElementById("evGuests").value;
+      const catering = document.getElementById("evCatering").value;
+      const needRooms = document.getElementById("evNeedRooms").value;
+      const roomCount = needRooms === "Yes" ? document.getElementById("evRoomCount").value : "0";
+      const name = document.getElementById("evName").value.trim();
+      const phone = document.getElementById("evPhone").value.trim();
+      const notes = document.getElementById("evNotes").value.trim();
+
+      const text = encodeURIComponent(
+        `Hi Amazing Grace Lodge! Event & Hall Enquiry (DEMO):\n` +
+        `• Event Type: ${type}\n` +
+        `• Date: ${date}\n` +
+        `• Guests: ${guests} pax\n` +
+        `• Need Rooms: ${needRooms}${needRooms === "Yes" ? ` (${roomCount} rooms)` : ""}\n` +
+        `• Catering/Kitchen: ${catering}\n` +
+        `• Contact: ${name} (${phone})\n` +
+        `• Notes: ${notes || "-"}`
+      );
+      window.open(`${WA_BASE}?text=${text}`, "_blank", "noopener");
+    });
+
+    // Group Stay Estimator
+    let lastEstRoomCount = 4;
+    function updateGroupEstimator() {
+      const guests = Math.max(2, parseInt(document.getElementById("estGuests").value, 10) || 2);
+      const nights = Math.max(1, parseInt(document.getElementById("estNights").value, 10) || 1);
+
+      const quads = Math.floor(guests / 4);
+      const rem = guests % 4;
+      const doubles = rem > 0 ? Math.ceil(rem / 2) : 0;
+      lastEstRoomCount = quads + doubles;
+
+      const perNight = (quads * 200) + (doubles * 110);
+      const total = perNight * nights;
+
+      document.getElementById("estOutput").innerHTML = `
+        <p><strong>Suggested Room Mix:</strong> ${quads > 0 ? `${quads}x Quad Room (4 pax)` : ""}${quads > 0 && doubles > 0 ? " + " : ""}${doubles > 0 ? `${doubles}x Double/Twin Room (2 pax)` : ""}</p>
+        <p><strong>Total Rooms Needed:</strong> ${lastEstRoomCount} rooms</p>
+        <p style="margin-bottom:0;"><strong>Sample Accommodation Total:</strong> <span style="color:var(--indigo);font-weight:700;font-size:1.1rem;">RM ${total}</span> (${nights} night${nights > 1 ? "s" : ""}, sample rates)</p>
+      `;
+    }
+
+    document.getElementById("estGuests").addEventListener("input", updateGroupEstimator);
+    document.getElementById("estNights").addEventListener("input", updateGroupEstimator);
+
+    function applyEstimatorToEvent() {
+      document.getElementById("evGuests").value = document.getElementById("estGuests").value;
+      document.getElementById("evGuests").dispatchEvent(new Event("input"));
+      document.getElementById("evNeedRooms").value = "Yes";
+      document.getElementById("evRoomCountWrap").style.display = "block";
+      document.getElementById("evRoomCount").value = lastEstRoomCount;
+      document.getElementById("evName").focus();
+      showToast("Room count copied to Event Enquiry Form");
+    }
+
+    /* =========================================================
+       6. GALLERY & LIGHTBOX (Keyboard + Touch Swipe)
+       ========================================================= */
+    let currentGalleryList = [...GALLERY_DATA];
+    let lbIndex = 0;
+
+    function renderGallery(cat = "all") {
+      currentGalleryList = cat === "all" ? [...GALLERY_DATA] : GALLERY_DATA.filter(g => g.cat === cat);
+      const grid = document.getElementById("galleryGrid");
+      grid.innerHTML = currentGalleryList.map((item, idx) => `
+        <div class="gal-item" tabindex="0" role="button" aria-label="Open photo: ${item.title}" onclick="openLightbox(${idx})" onkeydown="if(event.key==='Enter')openLightbox(${idx})">
+          <img src="${item.src}" alt="${item.title}" loading="lazy" />
+          <div class="gal-caption">${item.title}</div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll("#galFilterBar .filter-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll("#galFilterBar .filter-pill").forEach(p => p.classList.remove("active"));
+        pill.classList.add("active");
+        renderGallery(pill.dataset.cat);
+      });
+    });
+
+    function openLightbox(idx) {
+      lbIndex = idx;
+      updateLightboxView();
+      document.getElementById("lightboxModal").classList.add("open");
+      document.body.classList.add("modal-open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightboxModal").classList.remove("open");
+      document.body.classList.remove("modal-open");
+    }
+
+    function navLightbox(dir) {
+      lbIndex = (lbIndex + dir + currentGalleryList.length) % currentGalleryList.length;
+      updateLightboxView();
+    }
+
+    function updateLightboxView() {
+      const item = currentGalleryList[lbIndex];
+      document.getElementById("lbImage").src = item.src;
+      document.getElementById("lbImage").alt = item.title;
+      document.getElementById("lbCaptionText").textContent = `${lbIndex + 1} / ${currentGalleryList.length} — ${item.title}`;
+    }
+
+    // Touch swipe for Lightbox
+    let touchStartX = 0;
+    const lbSwipe = document.getElementById("lbSwipeArea");
+    lbSwipe.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    lbSwipe.addEventListener("touchend", e => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 45) navLightbox(diff < 0 ? 1 : -1);
+    }, { passive: true });
+
+    /* =========================================================
+       7. OWNER OTA SAVINGS CALCULATOR
+       ========================================================= */
+    function updateOtaSavings() {
+      const rate = parseFloat(document.getElementById("otaRate").value) || 0;
+      const bookings = parseFloat(document.getElementById("otaBookings").value) || 0;
+      const nights = parseFloat(document.getElementById("otaNights").value) || 0;
+      const comm = parseFloat(document.getElementById("otaComm").value) || 0;
+
+      const monthly = Math.round(rate * bookings * nights * (comm / 100));
+      const yearly = monthly * 12;
+
+      document.getElementById("otaResult").innerHTML = `
+        <p style="margin-bottom:4px;"><strong>Estimated Monthly Commission Saved:</strong> <span style="color:var(--sage-dark);font-weight:700;font-size:1.1rem;">RM ${monthly.toLocaleString()}</span></p>
+        <p style="margin-bottom:0;"><strong>Estimated Yearly Savings:</strong> <span style="color:var(--indigo);font-weight:700;font-size:1.15rem;">RM ${yearly.toLocaleString()} / year</span></p>
+      `;
+    }
+    ["otaRate", "otaBookings", "otaNights", "otaComm"].forEach(id => {
+      document.getElementById(id).addEventListener("input", updateOtaSavings);
+    });
+
+    /* =========================================================
+       8. 2-STEP BOOKING MODAL, DISCOUNTS, VOUCHER & PNG EXPORT
+       ========================================================= */
+    let bkAdults = 2;
+    let bkChildren = 0;
+    let appliedPromo = "";
+    let receiptDataUrl = "";
+    let currentBookingCalc = {};
+
+    function openBookingModal(roomId = "studio", ciStr = null, coStr = null) {
+      document.getElementById("bkRoom").value = roomId;
+      const d1 = ciStr ? parseISO(ciStr) : new Date(today.getTime() + 7 * 86400000);
+      const d2 = coStr ? parseISO(coStr) : new Date(d1.getTime() + 2 * 86400000);
+      document.getElementById("bkCheckin").value = fmtDateISO(d1);
+      document.getElementById("bkCheckout").value = fmtDateISO(d2);
+
+      backToStep1();
+      recalcBooking();
+      loadSavedVoucherIfAny();
+
+      document.getElementById("bookingModal").classList.add("open");
+      document.body.classList.add("modal-open");
+    }
+
+    function closeBookingModal() {
+      document.getElementById("bookingModal").classList.remove("open");
+      document.body.classList.remove("modal-open");
+    }
+
+    function stepGuest(type, delta) {
+      if (type === "adults") {
+        bkAdults = Math.min(6, Math.max(1, bkAdults + delta));
+        document.getElementById("bkAdultsVal").textContent = bkAdults;
+      } else {
+        bkChildren = Math.min(4, Math.max(0, bkChildren + delta));
+        document.getElementById("bkChildrenVal").textContent = bkChildren;
+      }
+      recalcBooking();
+    }
+
+    function applyPromoCode() {
+      const raw = document.getElementById("bkPromo").value.trim().toUpperCase();
+      const msgEl = document.getElementById("promoMsg");
+      if (raw === "DIRECT10" || raw === "WEEKDAY") {
+        appliedPromo = raw;
+        msgEl.textContent = `Code ${raw} checked! Single best discount applied.`;
+        msgEl.style.color = "var(--sage-dark)";
+      } else if (!raw) {
+        appliedPromo = "";
+        msgEl.textContent = "";
+      } else {
+        appliedPromo = "";
+        msgEl.textContent = "Invalid demo code. Try DIRECT10 or WEEKDAY.";
+        msgEl.style.color = "var(--danger)";
+      }
+      recalcBooking();
+    }
+
+    function isAllWeekdayNights(ci, nights) {
+      for (let i = 0; i < nights; i++) {
+        const d = new Date(ci.getTime() + i * 86400000);
+        const day = d.getDay(); // 0=Sun, 5=Fri, 6=Sat
+        if (day === 5 || day === 6) return false;
+      }
+      return true;
+    }
+
+    function recalcBooking() {
+      const roomId = document.getElementById("bkRoom").value;
+      const room = ROOMS_DATA.find(r => r.id === roomId);
+      const tier = document.getElementById("bkTier").value;
+      const ci = parseISO(document.getElementById("bkCheckin").value) || today;
+      let co = parseISO(document.getElementById("bkCheckout").value) || new Date(ci.getTime() + 86400000);
+      if (co <= ci) {
+        co = new Date(ci.getTime() + 86400000);
+        document.getElementById("bkCheckout").value = fmtDateISO(co);
+      }
+
+      const nights = Math.max(1, Math.round((co - ci) / 86400000));
+      const baseNightly = tier === "flex" ? Math.round(room.price * 1.15) : room.price;
+      const roomSubtotal = baseNightly * nights;
+
+      // Determine SINGLE BEST discount (3+ nights 5%, 5+ nights 10%, DIRECT10 10%, WEEKDAY 12%)
+      let bestPct = 0;
+      let bestLabel = "None";
+
+      if (nights >= 5 && 10 > bestPct) { bestPct = 10; bestLabel = "5+ Nights (10% off)"; }
+      else if (nights >= 3 && 5 > bestPct) { bestPct = 5; bestLabel = "3+ Nights (5% off)"; }
+
+      if (appliedPromo === "DIRECT10" && 10 >= bestPct) {
+        bestPct = 10; bestLabel = "Promo DIRECT10 (10% off)";
+      }
+      if (appliedPromo === "WEEKDAY") {
+        if (isAllWeekdayNights(ci, nights) && 12 >= bestPct) {
+          bestPct = 12; bestLabel = "Promo WEEKDAY Sun–Thu (12% off)";
+        } else if (!isAllWeekdayNights(ci, nights)) {
+          document.getElementById("promoMsg").textContent = "WEEKDAY applies only when all stay nights are Sun–Thu.";
+          document.getElementById("promoMsg").style.color = "var(--danger)";
+        }
+      }
+
+      const discountAmt = Math.round(roomSubtotal * (bestPct / 100));
+      const roomAfterDiscount = roomSubtotal - discountAmt;
+
+      // Add-ons (discounts do NOT apply to add-ons or deposit)
+      let addonsTotal = 0;
+      const addonsList = [];
+      if (document.getElementById("addKitchen").checked) { addonsTotal += 50; addonsList.push("Kitchen Rental (RM 50)"); }
+      if (document.getElementById("addBbq").checked) { addonsTotal += 40; addonsList.push("BBQ Set (RM 40)"); }
+      if (document.getElementById("addBreakfast").checked) {
+        const bf = 15 * (bkAdults + bkChildren) * nights;
+        addonsTotal += bf;
+        addonsList.push(`Breakfast (RM ${bf})`);
+      }
+      if (document.getElementById("addFirewood").checked) { addonsTotal += 25; addonsList.push("Firewood (RM 25)"); }
+
+      const deposit = 50; // RM 50 sample
+      const stayTotal = roomAfterDiscount + addonsTotal;
+
+      currentBookingCalc = {
+        roomName: room.name,
+        tierName: tier === "flex" ? "Instant Priority / Flexible" : "Direct Saver",
+        checkin: fmtDateISO(ci),
+        checkout: fmtDateISO(co),
+        nights,
+        adults: bkAdults,
+        children: bkChildren,
+        roomSubtotal,
+        bestLabel,
+        discountAmt,
+        addonsTotal,
+        addonsList,
+        stayTotal,
+        deposit
+      };
+
+      document.getElementById("bkSummaryBox").innerHTML = `
+        <p><strong>${room.name}</strong> (${currentBookingCalc.tierName}) &times; ${nights} night${nights > 1 ? "s" : ""}: <strong>RM ${roomSubtotal}</strong></p>
+        ${discountAmt > 0 ? `<p style="color:var(--sage-dark);"><strong>Best Discount (${bestLabel}):</strong> -RM ${discountAmt}</p>` : ""}
+        ${addonsTotal > 0 ? `<p><strong>Add-ons:</strong> +RM ${addonsTotal} <small>(${addonsList.join(", ")})</small></p>` : ""}
+        <p style="font-size:1.05rem;color:var(--indigo);margin-top:6px;"><strong>Stay Total (100%): RM ${stayTotal}</strong> <small>(sample)</small></p>
+        <p style="font-size:0.86rem;color:var(--muted);margin-bottom:0;">+ Refundable Security Deposit: <strong>RM ${deposit} sample</strong> (collected separately)</p>
+      `;
+    }
+
+    function sendBookingWhatsApp() {
+      const name = document.getElementById("bkName").value.trim() || "Guest";
+      const phone = document.getElementById("bkPhone").value.trim() || "-";
+      const arrival = document.getElementById("bkArrival").value;
+      const notes = document.getElementById("bkNotes").value.trim();
+      const c = currentBookingCalc;
+
+      const msg = encodeURIComponent(
+        `DEMO ONLY — Direct Booking Enquiry (Amazing Grace Lodge)\n` +
+        `• Guest: ${name} (${phone})\n` +
+        `• Room: ${c.roomName} [${c.tierName}]\n` +
+        `• Dates: ${c.checkin} to ${c.checkout} (${c.nights} nights)\n` +
+        `• Guests: ${c.adults} Adults, ${c.children} Children\n` +
+        `• Est. Arrival: ${arrival}\n` +
+        `• Sample Stay Total: RM ${c.stayTotal} + RM ${c.deposit} sample deposit\n` +
+        `• Requests: ${notes || "-"}\n` +
+        `(DEMO ONLY — no payment made)`
+      );
+      window.open(`${WA_BASE}?text=${msg}`, "_blank", "noopener");
+    }
+
+    function goToStep2() {
+      const name = document.getElementById("bkName").value.trim();
+      const phone = document.getElementById("bkPhone").value.trim();
+      if (!name || !phone) {
+        showToast("Please enter your Name and WhatsApp number first.");
+        return;
+      }
+      document.getElementById("bkStep1").style.display = "none";
+      document.getElementById("bkStep2").style.display = "block";
+      document.getElementById("step2TotalBox").innerHTML = `
+        <strong>Sample Stay Total (100%):</strong> RM ${currentBookingCalc.stayTotal}<br>
+        <strong>Security Deposit:</strong> RM ${currentBookingCalc.deposit} sample (shown separately)
+      `;
+    }
+
+    function backToStep1() {
+      document.getElementById("bkStep2").style.display = "none";
+      document.getElementById("bkStep1").style.display = "block";
+    }
+
+    function handleReceiptUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        receiptDataUrl = reader.result;
+        document.getElementById("receiptPreviewImg").src = receiptDataUrl;
+        document.getElementById("receiptPreviewWrap").style.display = "flex";
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function removeReceipt() {
+      receiptDataUrl = "";
+      document.getElementById("receiptInput").value = "";
+      document.getElementById("receiptPreviewWrap").style.display = "none";
+    }
+
+    function copyFakeBank() {
+      navigator.clipboard?.writeText("0000 0000 0000").catch(() => {});
+      showToast("Demo number copied");
+    }
+
+    let activeVoucher = null;
+
+    function generateVoucher() {
+      const name = document.getElementById("bkName").value.trim() || "Demo Guest";
+      const phone = document.getElementById("bkPhone").value.trim() || "013-000 0000";
+      const c = currentBookingCalc;
+      const bookingId = "AGL-DEMO-" + Math.floor(100000 + Math.random() * 900000);
+
+      activeVoucher = {
+        bookingId,
+        status: "DEMO ONLY — Preview Voucher (Not a paid reservation)",
+        guest: name,
+        whatsapp: phone,
+        dates: `${c.checkin} to ${c.checkout} (${c.nights} nights)`,
+        room: `${c.roomName} (${c.tierName})`,
+        total: `RM ${c.stayTotal} + RM ${c.deposit} sample deposit`,
+        note: "Please arrive in daylight. The entrance road is one-way and on a hill."
+      };
+
+      try {
+        localStorage.setItem("agl_demo_voucher", JSON.stringify(activeVoucher));
+      } catch (err) { /* ignore storage errors */ }
+
+      renderVoucherCard();
+      showToast("Demo Booking Voucher generated!");
+    }
+
+    function loadSavedVoucherIfAny() {
+      try {
+        const raw = localStorage.getItem("agl_demo_voucher");
+        if (raw) {
+          activeVoucher = JSON.parse(raw);
+          renderVoucherCard();
+        }
+      } catch (err) { /* ignore */ }
+    }
+
+    function renderVoucherCard() {
+      if (!activeVoucher) return;
+      const v = activeVoucher;
+      document.getElementById("voucherOutputWrap").style.display = "block";
+      document.getElementById("voucherCardDisplay").innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <strong style="font-family:var(--font-head);font-size:1.15rem;color:var(--indigo);">Amazing Grace Lodge — E-Voucher</strong>
+          <span class="demo-badge" style="margin:0;">DEMO ONLY</span>
+        </div>
+        <p style="font-size:0.88rem;"><strong>Booking ID:</strong> ${v.bookingId}</p>
+        <p style="font-size:0.88rem;"><strong>Status:</strong> ${v.status}</p>
+        <p style="font-size:0.88rem;"><strong>Guest:</strong> ${v.guest} (${v.whatsapp})</p>
+        <p style="font-size:0.88rem;"><strong>Dates:</strong> ${v.dates}</p>
+        <p style="font-size:0.88rem;"><strong>Room:</strong> ${v.room}</p>
+        <p style="font-size:0.88rem;"><strong>Sample Total:</strong> ${v.total}</p>
+        <div style="margin-top:10px;padding:10px;background:#FFF8E7;border-left:4px solid var(--gold);font-size:0.84rem;font-weight:700;">
+          ${v.note}
+        </div>
+      `;
+    }
+
+    function getVoucherText() {
+      const v = activeVoucher;
+      return `DEMO ONLY — AMAZING GRACE LODGE VOUCHER\n` +
+        `Booking ID: ${v.bookingId}\n` +
+        `Status: ${v.status}\n` +
+        `Guest: ${v.guest} (${v.whatsapp})\n` +
+        `Dates: ${v.dates}\n` +
+        `Room: ${v.room}\n` +
+        `Total: ${v.total}\n` +
+        `Arrival Note: ${v.note}\n` +
+        `[DEMO ONLY — Not a real booking or payment receipt]`;
+    }
+
+    function copyVoucherSummary() {
+      if (!activeVoucher) return;
+      navigator.clipboard?.writeText(getVoucherText()).catch(() => {});
+      showToast("Demo voucher summary copied!");
+    }
+
+    function sendVoucherWhatsApp() {
+      if (!activeVoucher) return;
+      window.open(`${WA_BASE}?text=${encodeURIComponent(getVoucherText())}`, "_blank", "noopener");
+    }
+
+    function shareVoucher() {
+      if (!activeVoucher) return;
+      if (navigator.share) {
+        navigator.share({ title: "Amazing Grace Lodge (DEMO Voucher)", text: getVoucherText() }).catch(() => {});
+      } else {
+        copyVoucherSummary();
+      }
+    }
+
+    function deleteSavedVoucher() {
+      activeVoucher = null;
+      try { localStorage.removeItem("agl_demo_voucher"); } catch (err) { /* ignore */ }
+      document.getElementById("voucherOutputWrap").style.display = "none";
+      showToast("Saved demo voucher deleted.");
+    }
+
+    function downloadVoucherPNG() {
+      if (!activeVoucher) return;
+      const v = activeVoucher;
+      const canvas = document.createElement("canvas");
+      canvas.width = 760;
+      canvas.height = 460;
+      const ctx = canvas.getContext("2d");
+
+      // Background
+      ctx.fillStyle = "#FAF4E8";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Header bar
+      ctx.fillStyle = "#24344D";
+      ctx.fillRect(0, 0, canvas.width, 84);
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.font = "bold 24px Georgia, serif";
+      ctx.fillText("Amazing Grace Lodge — Kundasang", 28, 42);
+
+      ctx.fillStyle = "#E3A93B";
+      ctx.font = "bold 14px sans-serif";
+      ctx.fillText("DEMO ONLY — SAMPLE BOOKING VOUCHER (NOT A REAL PAYMENT)", 28, 66);
+
+      // Body details
+      ctx.fillStyle = "#2E2A27";
+      ctx.font = "bold 16px sans-serif";
+      const rows = [
+        `Booking ID: ${v.bookingId}`,
+        `Status: ${v.status}`,
+        `Guest: ${v.guest} (${v.whatsapp})`,
+        `Dates: ${v.dates}`,
+        `Room: ${v.room}`,
+        `Sample Total: ${v.total}`
+      ];
+      rows.forEach((line, i) => {
+        ctx.fillText(line, 28, 128 + i * 36);
+      });
+
+      // Arrival warning box
+      ctx.fillStyle = "#FFF0D4";
+      ctx.fillRect(28, 355, canvas.width - 56, 54);
+      ctx.fillStyle = "#24344D";
+      ctx.font = "bold 14px sans-serif";
+      ctx.fillText("NOTE: " + v.note, 42, 387);
+
+      // Footer
+      ctx.fillStyle = "#5C554F";
+      ctx.font = "12px sans-serif";
+      ctx.fillText("DEMO ONLY • Crafted by @_HSTUDIO24", 28, 438);
+
+      const link = document.createElement("a");
+      link.download = `${v.bookingId}.png`;
+      link.href = canvas.toDataURL("image/png");
+      link.click();
+    }
+
+    /* =========================================================
+       9. MOBILE BOTTOM NAV (Gliding Pill, Ripple, Scroll-Spy & Hide-on-Scroll)
+       ========================================================= */
+    const mbnNav = document.getElementById("mobileBottomNav");
+    const mbnIndicator = document.getElementById("mbnIndicator");
+    const mbnTabs = Array.from(document.querySelectorAll(".mbn-tab[data-target]"));
+
+    function setActiveBottomTab(index) {
+      mbnTabs.forEach((tab, idx) => {
+        const isAct = idx === index;
+        tab.classList.toggle("active", isAct);
+        if (isAct) tab.setAttribute("aria-current", "page");
+        else tab.removeAttribute("aria-current");
+      });
+      if (mbnIndicator) {
+        mbnIndicator.style.transform = `translateX(${index * 100}%)`;
+      }
+    }
+
+    // Ripple feedback on tap
+    document.querySelectorAll(".mbn-tab").forEach(tab => {
+      tab.addEventListener("pointerdown", (e) => {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const rect = tab.getBoundingClientRect();
+        const ripple = document.createElement("span");
+        const size = Math.max(rect.width, rect.height);
+        ripple.className = "mbn-ripple";
+        ripple.style.width = ripple.style.height = `${size}px`;
+        ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+        ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+        tab.appendChild(ripple);
+        ripple.addEventListener("animationend", () => ripple.remove());
+      });
+    });
+
+    // Smooth scroll on tab click
+    mbnTabs.forEach((tab, idx) => {
+      tab.addEventListener("click", (e) => {
+        e.preventDefault();
+        setActiveBottomTab(idx);
+        const target = document.getElementById(tab.dataset.target);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    });
+
+    // Scroll-spy with IntersectionObserver
+    const spySections = ["home", "availability", "rooms", "events"].map(id => document.getElementById(id));
+    const spyObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const idx = spySections.indexOf(entry.target);
+          if (idx !== -1) setActiveBottomTab(idx);
+        }
+      });
+    }, { rootMargin: "-35% 0px -50% 0px" });
+    spySections.forEach(sec => sec && spyObserver.observe(sec));
+
+    // Subtle hide on scroll down, return on scroll up
+    let lastScrollY = window.scrollY;
+    window.addEventListener("scroll", () => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const curY = window.scrollY;
+      if (curY > lastScrollY + 14 && curY > 160) {
+        mbnNav.classList.add("nav-hidden");
+      } else if (curY < lastScrollY - 8) {
+        mbnNav.classList.remove("nav-hidden");
+      }
+      lastScrollY = curY;
+    }, { passive: true });
+
+    /* =========================================================
+       10. KEYBOARD ACCESSIBILITY, SCROLL REVEAL & TOAST
+       ========================================================= */
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeBookingModal();
+        closeLightbox();
+      }
+      if (document.getElementById("lightboxModal").classList.contains("open")) {
+        if (e.key === "ArrowLeft") navLightbox(-1);
+        if (e.key === "ArrowRight") navLightbox(1);
+      }
+    });
+
+    // Backdrop click close
+    document.getElementById("bookingModal").addEventListener("click", e => {
+      if (e.target === e.currentTarget) closeBookingModal();
+    });
+    document.getElementById("lightboxModal").addEventListener("click", e => {
+      if (e.target === e.currentTarget) closeLightbox();
+    });
+
+    // Reveal observer
+    const revObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll(".reveal").forEach(el => revObserver.observe(el));
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toastEl");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // Initial render calls
+    renderCalendar();
+    renderRooms("all");
+    renderGallery("all");
+    updateGroupEstimator();
+    updateOtaSavings();
+  </script>
+</body>
+</html>
